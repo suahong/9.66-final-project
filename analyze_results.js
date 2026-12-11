@@ -44,7 +44,7 @@ function calculate(inputs){
   for(let i=0;i<6;i++){
     for(const [s,t] of conditions)for(let n=0;n<=6;n++)if(P(i,s,t,n)){
       for(let j=0;j<3;j++)add(1,"p_"+"ABC"[j],i,s,t,n,h=>P(i,s,t,n,h)[j]);
-      if(s==="associated"&&["AB","AC"].includes(t))add(4,"preference",i,s,t,n,h=>S(P(i,s,t,n,h)));
+      if(t==="AB"||(s==="associated"&&t==="AC"))add(4,"preference",i,s,t,n,h=>S(P(i,s,t,n,h)));
     }
     for(const n of (i===0?[0,6]:[0,1,2,3,4,5,6]))add(2,"oracle_jsd",i,"all","all",n,h=>mean(conditions.map(([s,t])=>J(P(i,s,t,n,h),oracle[t]))));
     for(const s of ["associated","neutral"]){
