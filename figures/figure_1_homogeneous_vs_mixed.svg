@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="475" viewBox="0 0 1060 475" role="img"><title>Probability of drawing the observed object again after 6 context bags</title><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#202b38}.axis{font-size:15px}.tick{font-size:13px;fill:#465463}.panel{font-size:16px;font-weight:bold}.legend{font-size:13px}.note{font-size:12px;fill:#526071}</style>
+<text x="200" y="26" class="panel" text-anchor="start" >A  Associated objects</text>
+<text x="650" y="26" class="panel" text-anchor="start" >B  Neutral objects</text>
+<rect x="310" y="43" width="16" height="11" fill="#3976A8" rx="1"/>
+<text x="333" y="54" class="legend" text-anchor="start" >Evenly mixed bags</text>
+<rect x="505" y="43" width="16" height="11" fill="#D48742" rx="1"/>
+<text x="528" y="54" class="legend" text-anchor="start" >Homogeneous bags</text>
+<line x1="200" y1="78" x2="200" y2="388" stroke="#8996a4" stroke-width="1.35"/>
+<text x="200" y="408" class="tick" text-anchor="middle" >0</text>
+<line x1="293.75" y1="78" x2="293.75" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="293.75" y="408" class="tick" text-anchor="middle" >25</text>
+<line x1="387.5" y1="78" x2="387.5" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="387.5" y="408" class="tick" text-anchor="middle" >50</text>
+<line x1="481.25" y1="78" x2="481.25" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="481.25" y="408" class="tick" text-anchor="middle" >75</text>
+<line x1="575" y1="78" x2="575" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="575" y="408" class="tick" text-anchor="middle" >100</text>
+<line x1="200" y1="388" x2="575" y2="388" stroke="#8996a4" stroke-width="1"/>
+<line x1="200" y1="78" x2="200" y2="388" stroke="#8996a4" stroke-width="1"/>
+<text x="189" y="107.833" class="tick" text-anchor="end" >Human</text>
+<rect x="200" y="85.833" width="128.567" height="16" fill="#3976A8" rx="1"/>
+<line x1="324.316" y1="93.833" x2="334.992" y2="93.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="324.316" y1="89.833" x2="324.316" y2="97.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="334.992" y1="89.833" x2="334.992" y2="97.833" stroke="#273343" stroke-width="1.4"/>
+<rect x="200" y="105.833" width="294.833" height="16" fill="#D48742" rx="1"/>
+<line x1="433.083" y1="113.833" x2="551" y2="113.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="433.083" y1="109.833" x2="433.083" y2="117.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="551" y1="109.833" x2="551" y2="117.833" stroke="#273343" stroke-width="1.4"/>
+<text x="189" y="159.5" class="tick" text-anchor="end" >Bayes basic</text>
+<rect x="200" y="137.5" width="175.2" height="16" fill="#3976A8" rx="1"/>
+<rect x="200" y="157.5" width="351.044" height="16" fill="#D48742" rx="1"/>
+<text x="189" y="211.167" class="tick" text-anchor="end" >Bayes pairs</text>
+<rect x="200" y="189.167" width="186.376" height="16" fill="#3976A8" rx="1"/>
+<rect x="200" y="209.167" width="352.82" height="16" fill="#D48742" rx="1"/>
+<text x="189" y="262.833" class="tick" text-anchor="end" >Qwen2.5-0.5B-Instruct</text>
+<rect x="200" y="240.833" width="191.466" height="16" fill="#3976A8" rx="1"/>
+<rect x="200" y="260.833" width="193.174" height="16" fill="#D48742" rx="1"/>
+<text x="189" y="314.5" class="tick" text-anchor="end" >Qwen2.5-3B-Instruct</text>
+<rect x="200" y="292.5" width="366.742" height="16" fill="#3976A8" rx="1"/>
+<rect x="200" y="312.5" width="316.071" height="16" fill="#D48742" rx="1"/>
+<text x="189" y="366.167" class="tick" text-anchor="end" >Qwen2.5-7B-Instruct</text>
+<rect x="200" y="344.167" width="120.995" height="16" fill="#3976A8" rx="1"/>
+<rect x="200" y="364.167" width="82.299" height="16" fill="#D48742" rx="1"/>
+<text x="387.5" y="433" class="axis" text-anchor="middle" >Probability of another toothbrush (%)</text>
+<line x1="650" y1="78" x2="650" y2="388" stroke="#8996a4" stroke-width="1.35"/>
+<text x="650" y="408" class="tick" text-anchor="middle" >0</text>
+<line x1="743.75" y1="78" x2="743.75" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="743.75" y="408" class="tick" text-anchor="middle" >25</text>
+<line x1="837.5" y1="78" x2="837.5" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="837.5" y="408" class="tick" text-anchor="middle" >50</text>
+<line x1="931.25" y1="78" x2="931.25" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="931.25" y="408" class="tick" text-anchor="middle" >75</text>
+<line x1="1025" y1="78" x2="1025" y2="388" stroke="#e3e8ee" stroke-width="1"/>
+<text x="1025" y="408" class="tick" text-anchor="middle" >100</text>
+<line x1="650" y1="388" x2="1025" y2="388" stroke="#8996a4" stroke-width="1"/>
+<line x1="650" y1="78" x2="650" y2="388" stroke="#8996a4" stroke-width="1"/>
+<rect x="650" y="85.833" width="126.075" height="16" fill="#3976A8" rx="1"/>
+<line x1="766.325" y1="93.833" x2="784.242" y2="93.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="766.325" y1="89.833" x2="766.325" y2="97.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="784.242" y1="89.833" x2="784.242" y2="97.833" stroke="#273343" stroke-width="1.4"/>
+<rect x="650" y="105.833" width="294.583" height="16" fill="#D48742" rx="1"/>
+<line x1="878.498" y1="113.833" x2="1000.5" y2="113.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="878.498" y1="109.833" x2="878.498" y2="117.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="1000.5" y1="109.833" x2="1000.5" y2="117.833" stroke="#273343" stroke-width="1.4"/>
+<rect x="650" y="137.5" width="175.2" height="16" fill="#3976A8" rx="1"/>
+<rect x="650" y="157.5" width="351.044" height="16" fill="#D48742" rx="1"/>
+<rect x="650" y="189.167" width="186.376" height="16" fill="#3976A8" rx="1"/>
+<rect x="650" y="209.167" width="352.82" height="16" fill="#D48742" rx="1"/>
+<rect x="650" y="240.833" width="195.805" height="16" fill="#3976A8" rx="1"/>
+<rect x="650" y="260.833" width="196.977" height="16" fill="#D48742" rx="1"/>
+<rect x="650" y="292.5" width="273.291" height="16" fill="#3976A8" rx="1"/>
+<rect x="650" y="312.5" width="279.116" height="16" fill="#D48742" rx="1"/>
+<rect x="650" y="344.167" width="263.144" height="16" fill="#3976A8" rx="1"/>
+<rect x="650" y="364.167" width="366.224" height="16" fill="#D48742" rx="1"/>
+<text x="837.5" y="433" class="axis" text-anchor="middle" >Probability of another red marble (%)</text>
+<text x="10" y="68" class="axis" text-anchor="start" >Learner</text>
+<text x="200" y="461" class="note" text-anchor="start" >Human bars: mean ± 95% participant-bootstrap confidence interval (N = 15).</text>
+</svg>
