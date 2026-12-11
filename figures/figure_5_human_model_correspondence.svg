@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="715" viewBox="0 0 1280 715" role="img"><title>Figure 5 | Correspondence with human judgments</title><desc>Matched trials only; confidence intervals reflect resampling human participants, not model or stimulus uncertainty.</desc><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#263244}.title{font-size:25px;font-weight:700}.sub{font-size:13px;fill:#526071}.panel{font-size:16px;font-weight:700}.label{font-size:13px}.tick{font-size:11px;fill:#596575}.tiny{font-size:10px;fill:#465467}</style>
+<text x="25" y="35" class="title" text-anchor="start" >Figure 5 | Correspondence with human judgments</text>
+<text x="25" y="57" class="sub" text-anchor="start" >Matched trials only; confidence intervals reflect resampling human participants, not model or stimulus uncertainty.</text>
+<text x="30" y="97" class="panel" text-anchor="start" >A   Overall JSD from human mean</text>
+<text x="660" y="97" class="panel" text-anchor="start" >C   MAE in changes from baseline</text>
+<line x1="75" y1="355" x2="605" y2="355" stroke="#a5afbb" stroke-width="1.25"/>
+<text x="69" y="359" class="tick" text-anchor="end" >0</text>
+<line x1="75" y1="280" x2="605" y2="280" stroke="#e0e6ec" stroke-width="1"/>
+<text x="69" y="284" class="tick" text-anchor="end" >0.1</text>
+<line x1="75" y1="205" x2="605" y2="205" stroke="#e0e6ec" stroke-width="1"/>
+<text x="69" y="209" class="tick" text-anchor="end" >0.2</text>
+<line x1="75" y1="130" x2="605" y2="130" stroke="#e0e6ec" stroke-width="1"/>
+<text x="69" y="134" class="tick" text-anchor="end" >0.3</text>
+<line x1="75" y1="130" x2="75" y2="355" stroke="#9aa6b2" stroke-width="1"/>
+<line x1="75" y1="355" x2="605" y2="355" stroke="#9aa6b2" stroke-width="1"/>
+<text x="128" y="374" class="tick" text-anchor="middle" >Basic</text>
+<rect x="104" y="325.294" width="48" height="29.706" fill="#397f98" rx="1"/>
+<line x1="128" y1="333.569" x2="128" y2="310.944" stroke="#253244" stroke-width="1.25"/>
+<line x1="125" y1="333.569" x2="131" y2="333.569" stroke="#253244" stroke-width="1.25"/>
+<line x1="125" y1="310.944" x2="131" y2="310.944" stroke="#253244" stroke-width="1.25"/>
+<text x="128" y="304.944" class="tiny" text-anchor="middle" >0.040</text>
+<text x="234" y="374" class="tick" text-anchor="middle" >Pairs</text>
+<rect x="210" y="322.866" width="48" height="32.134" fill="#397f98" rx="1"/>
+<line x1="234" y1="331.347" x2="234" y2="308.304" stroke="#253244" stroke-width="1.25"/>
+<line x1="231" y1="331.347" x2="237" y2="331.347" stroke="#253244" stroke-width="1.25"/>
+<line x1="231" y1="308.304" x2="237" y2="308.304" stroke="#253244" stroke-width="1.25"/>
+<text x="234" y="302.304" class="tiny" text-anchor="middle" >0.043</text>
+<text x="340" y="374" class="tick" text-anchor="middle" >0.5B</text>
+<rect x="316" y="340.049" width="48" height="14.951" fill="#397f98" rx="1"/>
+<line x1="340" y1="344.36" x2="340" y2="326.835" stroke="#253244" stroke-width="1.25"/>
+<line x1="337" y1="344.36" x2="343" y2="344.36" stroke="#253244" stroke-width="1.25"/>
+<line x1="337" y1="326.835" x2="343" y2="326.835" stroke="#253244" stroke-width="1.25"/>
+<text x="340" y="320.835" class="tiny" text-anchor="middle" >0.020</text>
+<text x="446" y="374" class="tick" text-anchor="middle" >3B</text>
+<rect x="422" y="218.627" width="48" height="136.373" fill="#397f98" rx="1"/>
+<line x1="446" y1="232.993" x2="446" y2="202.1" stroke="#253244" stroke-width="1.25"/>
+<line x1="443" y1="232.993" x2="449" y2="232.993" stroke="#253244" stroke-width="1.25"/>
+<line x1="443" y1="202.1" x2="449" y2="202.1" stroke="#253244" stroke-width="1.25"/>
+<text x="446" y="196.1" class="tiny" text-anchor="middle" >0.182</text>
+<text x="552" y="374" class="tick" text-anchor="middle" >7B</text>
+<rect x="528" y="279.451" width="48" height="75.549" fill="#397f98" rx="1"/>
+<line x1="552" y1="284.39" x2="552" y2="270.679" stroke="#253244" stroke-width="1.25"/>
+<line x1="549" y1="284.39" x2="555" y2="284.39" stroke="#253244" stroke-width="1.25"/>
+<line x1="549" y1="270.679" x2="555" y2="270.679" stroke="#253244" stroke-width="1.25"/>
+<text x="552" y="264.679" class="tiny" text-anchor="middle" >0.101</text>
+<line x1="705" y1="355" x2="1235" y2="355" stroke="#a5afbb" stroke-width="1.25"/>
+<text x="699" y="359" class="tick" text-anchor="end" >0</text>
+<line x1="705" y1="290.714" x2="1235" y2="290.714" stroke="#e0e6ec" stroke-width="1"/>
+<text x="699" y="294.714" class="tick" text-anchor="end" >10</text>
+<line x1="705" y1="226.429" x2="1235" y2="226.429" stroke="#e0e6ec" stroke-width="1"/>
+<text x="699" y="230.429" class="tick" text-anchor="end" >20</text>
+<line x1="705" y1="162.143" x2="1235" y2="162.143" stroke="#e0e6ec" stroke-width="1"/>
+<text x="699" y="166.143" class="tick" text-anchor="end" >30</text>
+<line x1="705" y1="130" x2="705" y2="355" stroke="#9aa6b2" stroke-width="1"/>
+<line x1="705" y1="355" x2="1235" y2="355" stroke="#9aa6b2" stroke-width="1"/>
+<text x="758" y="374" class="tick" text-anchor="middle" >Basic</text>
+<rect x="734" y="265.66" width="48" height="89.34" fill="#397f98" rx="1"/>
+<line x1="758" y1="291.381" x2="758" y2="241.05" stroke="#253244" stroke-width="1.25"/>
+<line x1="755" y1="291.381" x2="761" y2="291.381" stroke="#253244" stroke-width="1.25"/>
+<line x1="755" y1="241.05" x2="761" y2="241.05" stroke="#253244" stroke-width="1.25"/>
+<text x="758" y="235.05" class="tiny" text-anchor="middle" >13.9</text>
+<text x="864" y="374" class="tick" text-anchor="middle" >Pairs</text>
+<rect x="840" y="258.336" width="48" height="96.664" fill="#397f98" rx="1"/>
+<line x1="864" y1="284.395" x2="864" y2="233.726" stroke="#253244" stroke-width="1.25"/>
+<line x1="861" y1="284.395" x2="867" y2="284.395" stroke="#253244" stroke-width="1.25"/>
+<line x1="861" y1="233.726" x2="867" y2="233.726" stroke="#253244" stroke-width="1.25"/>
+<text x="864" y="227.726" class="tiny" text-anchor="middle" >15.0</text>
+<text x="970" y="374" class="tick" text-anchor="middle" >0.5B</text>
+<rect x="946" y="298.271" width="48" height="56.729" fill="#397f98" rx="1"/>
+<line x1="970" y1="312.87" x2="970" y2="278.891" stroke="#253244" stroke-width="1.25"/>
+<line x1="967" y1="312.87" x2="973" y2="312.87" stroke="#253244" stroke-width="1.25"/>
+<line x1="967" y1="278.891" x2="973" y2="278.891" stroke="#253244" stroke-width="1.25"/>
+<text x="970" y="272.891" class="tiny" text-anchor="middle" >8.8</text>
+<text x="1076" y="374" class="tick" text-anchor="middle" >3B</text>
+<rect x="1052" y="281.841" width="48" height="73.159" fill="#397f98" rx="1"/>
+<line x1="1076" y1="293.175" x2="1076" y2="266.951" stroke="#253244" stroke-width="1.25"/>
+<line x1="1073" y1="293.175" x2="1079" y2="293.175" stroke="#253244" stroke-width="1.25"/>
+<line x1="1073" y1="266.951" x2="1079" y2="266.951" stroke="#253244" stroke-width="1.25"/>
+<text x="1076" y="260.951" class="tiny" text-anchor="middle" >11.4</text>
+<text x="1182" y="374" class="tick" text-anchor="middle" >7B</text>
+<rect x="1158" y="198.659" width="48" height="156.341" fill="#397f98" rx="1"/>
+<line x1="1182" y1="224.364" x2="1182" y2="174.999" stroke="#253244" stroke-width="1.25"/>
+<line x1="1179" y1="224.364" x2="1185" y2="224.364" stroke="#253244" stroke-width="1.25"/>
+<line x1="1179" y1="174.999" x2="1185" y2="174.999" stroke="#253244" stroke-width="1.25"/>
+<text x="1182" y="168.999" class="tiny" text-anchor="middle" >24.3</text>
+<text x="340" y="395" class="label" text-anchor="middle" >JSD (bits; lower is closer)</text>
+<text x="970" y="395" class="label" text-anchor="middle" >Mean absolute error (percentage points; lower is closer)</text>
+<text x="30" y="440" class="panel" text-anchor="start" >B   JSD by condition (mean over matched evidence levels)</text>
+<text x="225.5" y="466" class="tick" text-anchor="middle" >Assoc.</text>
+<text x="225.5" y="481" class="tick" text-anchor="middle" >baseline</text>
+<text x="344.5" y="466" class="tick" text-anchor="middle" >Neutral</text>
+<text x="344.5" y="481" class="tick" text-anchor="middle" >baseline</text>
+<text x="463.5" y="466" class="tick" text-anchor="middle" >Assoc.</text>
+<text x="463.5" y="481" class="tick" text-anchor="middle" >AB</text>
+<text x="582.5" y="466" class="tick" text-anchor="middle" >Assoc.</text>
+<text x="582.5" y="481" class="tick" text-anchor="middle" >AC</text>
+<text x="701.5" y="466" class="tick" text-anchor="middle" >Neutral</text>
+<text x="701.5" y="481" class="tick" text-anchor="middle" >AB</text>
+<text x="820.5" y="466" class="tick" text-anchor="middle" >Assoc.</text>
+<text x="820.5" y="481" class="tick" text-anchor="middle" >mixed</text>
+<text x="939.5" y="466" class="tick" text-anchor="middle" >Neutral</text>
+<text x="939.5" y="481" class="tick" text-anchor="middle" >mixed</text>
+<text x="1058.5" y="466" class="tick" text-anchor="middle" >Assoc.</text>
+<text x="1058.5" y="481" class="tick" text-anchor="middle" >homog.</text>
+<text x="1177.5" y="466" class="tick" text-anchor="middle" >Neutral</text>
+<text x="1177.5" y="481" class="tick" text-anchor="middle" >homog.</text>
+<text x="154" y="511" class="label" text-anchor="end" >Bayes basic</text>
+<rect x="166" y="490" width="117" height="30" fill="rgb(207,223,233)" rx="1"/>
+<text x="225.5" y="511" class="label" text-anchor="middle" >0.099</text>
+<rect x="285" y="490" width="117" height="30" fill="rgb(198,218,229)" rx="1"/>
+<text x="344.5" y="511" class="label" text-anchor="middle" >0.124</text>
+<rect x="404" y="490" width="117" height="30" fill="rgb(232,241,246)" rx="1"/>
+<text x="463.5" y="511" class="label" text-anchor="middle" >0.021</text>
+<rect x="523" y="490" width="117" height="30" fill="rgb(229,239,244)" rx="1"/>
+<text x="582.5" y="511" class="label" text-anchor="middle" >0.030</text>
+<rect x="642" y="490" width="117" height="30" fill="rgb(230,240,245)" rx="1"/>
+<text x="701.5" y="511" class="label" text-anchor="middle" >0.027</text>
+<rect x="761" y="490" width="117" height="30" fill="rgb(235,243,247)" rx="1"/>
+<text x="820.5" y="511" class="label" text-anchor="middle" >0.012</text>
+<rect x="880" y="490" width="117" height="30" fill="rgb(235,243,247)" rx="1"/>
+<text x="939.5" y="511" class="label" text-anchor="middle" >0.013</text>
+<rect x="999" y="490" width="117" height="30" fill="rgb(227,238,243)" rx="1"/>
+<text x="1058.5" y="511" class="label" text-anchor="middle" >0.036</text>
+<rect x="1118" y="490" width="117" height="30" fill="rgb(227,238,243)" rx="1"/>
+<text x="1177.5" y="511" class="label" text-anchor="middle" >0.036</text>
+<text x="154" y="543" class="label" text-anchor="end" >Bayes pairs</text>
+<rect x="166" y="522" width="117" height="30" fill="rgb(202,221,231)" rx="1"/>
+<text x="225.5" y="543" class="label" text-anchor="middle" >0.112</text>
+<rect x="285" y="522" width="117" height="30" fill="rgb(194,214,226)" rx="1"/>
+<text x="344.5" y="543" class="label" text-anchor="middle" >0.139</text>
+<rect x="404" y="522" width="117" height="30" fill="rgb(233,242,246)" rx="1"/>
+<text x="463.5" y="543" class="label" text-anchor="middle" >0.020</text>
+<rect x="523" y="522" width="117" height="30" fill="rgb(230,240,245)" rx="1"/>
+<text x="582.5" y="543" class="label" text-anchor="middle" >0.028</text>
+<rect x="642" y="522" width="117" height="30" fill="rgb(230,240,245)" rx="1"/>
+<text x="701.5" y="543" class="label" text-anchor="middle" >0.027</text>
+<rect x="761" y="522" width="117" height="30" fill="rgb(233,242,246)" rx="1"/>
+<text x="820.5" y="543" class="label" text-anchor="middle" >0.018</text>
+<rect x="880" y="522" width="117" height="30" fill="rgb(233,242,246)" rx="1"/>
+<text x="939.5" y="543" class="label" text-anchor="middle" >0.019</text>
+<rect x="999" y="522" width="117" height="30" fill="rgb(226,237,243)" rx="1"/>
+<text x="1058.5" y="543" class="label" text-anchor="middle" >0.039</text>
+<rect x="1118" y="522" width="117" height="30" fill="rgb(226,237,243)" rx="1"/>
+<text x="1177.5" y="543" class="label" text-anchor="middle" >0.039</text>
+<text x="154" y="575" class="label" text-anchor="end" >Qwen 0.5B</text>
+<rect x="166" y="554" width="117" height="30" fill="rgb(237,244,248)" rx="1"/>
+<text x="225.5" y="575" class="label" text-anchor="middle" >0.007</text>
+<rect x="285" y="554" width="117" height="30" fill="rgb(236,244,247)" rx="1"/>
+<text x="344.5" y="575" class="label" text-anchor="middle" >0.010</text>
+<rect x="404" y="554" width="117" height="30" fill="rgb(236,244,248)" rx="1"/>
+<text x="463.5" y="575" class="label" text-anchor="middle" >0.008</text>
+<rect x="523" y="554" width="117" height="30" fill="rgb(236,244,248)" rx="1"/>
+<text x="582.5" y="575" class="label" text-anchor="middle" >0.009</text>
+<rect x="642" y="554" width="117" height="30" fill="rgb(235,243,247)" rx="1"/>
+<text x="701.5" y="575" class="label" text-anchor="middle" >0.013</text>
+<rect x="761" y="554" width="117" height="30" fill="rgb(232,241,245)" rx="1"/>
+<text x="820.5" y="575" class="label" text-anchor="middle" >0.022</text>
+<rect x="880" y="554" width="117" height="30" fill="rgb(231,240,245)" rx="1"/>
+<text x="939.5" y="575" class="label" text-anchor="middle" >0.026</text>
+<rect x="999" y="554" width="117" height="30" fill="rgb(220,232,239)" rx="1"/>
+<text x="1058.5" y="575" class="label" text-anchor="middle" >0.059</text>
+<rect x="1118" y="554" width="117" height="30" fill="rgb(221,233,240)" rx="1"/>
+<text x="1177.5" y="575" class="label" text-anchor="middle" >0.055</text>
+<text x="154" y="607" class="label" text-anchor="end" >Qwen 3B</text>
+<rect x="166" y="586" width="117" height="30" fill="rgb(177,203,218)" rx="1"/>
+<text x="225.5" y="607" class="label" text-anchor="middle" >0.188</text>
+<rect x="285" y="586" width="117" height="30" fill="rgb(226,237,243)" rx="1"/>
+<text x="344.5" y="607" class="label" text-anchor="middle" >0.040</text>
+<rect x="404" y="586" width="117" height="30" fill="rgb(143,179,201)" rx="1"/>
+<text x="463.5" y="607" class="label" text-anchor="middle" >0.293</text>
+<rect x="523" y="586" width="117" height="30" fill="rgb(154,187,207)" rx="1"/>
+<text x="582.5" y="607" class="label" text-anchor="middle" >0.259</text>
+<rect x="642" y="586" width="117" height="30" fill="rgb(205,223,232)" rx="1"/>
+<text x="701.5" y="607" class="label" text-anchor="middle" >0.103</text>
+<rect x="761" y="586" width="117" height="30" fill="rgb(110,156,185)" rx="1"/>
+<text x="820.5" y="607" class="label" text-anchor="middle" >0.394</text>
+<rect x="880" y="586" width="117" height="30" fill="rgb(196,216,228)" rx="1"/>
+<text x="939.5" y="607" class="label" text-anchor="middle" >0.130</text>
+<rect x="999" y="586" width="117" height="30" fill="rgb(221,233,240)" rx="1"/>
+<text x="1058.5" y="607" class="label" text-anchor="middle" >0.056</text>
+<rect x="1118" y="586" width="117" height="30" fill="rgb(218,232,239)" rx="1"/>
+<text x="1177.5" y="607" class="label" text-anchor="middle" >0.063</text>
+<text x="154" y="639" class="label" text-anchor="end" >Qwen 7B</text>
+<rect x="166" y="618" width="117" height="30" fill="rgb(222,234,241)" rx="1"/>
+<text x="225.5" y="639" class="label" text-anchor="middle" >0.052</text>
+<rect x="285" y="618" width="117" height="30" fill="rgb(125,167,193)" rx="1"/>
+<text x="344.5" y="639" class="label" text-anchor="middle" >0.347</text>
+<rect x="404" y="618" width="117" height="30" fill="rgb(226,237,243)" rx="1"/>
+<text x="463.5" y="639" class="label" text-anchor="middle" >0.039</text>
+<rect x="523" y="618" width="117" height="30" fill="rgb(219,232,239)" rx="1"/>
+<text x="582.5" y="639" class="label" text-anchor="middle" >0.061</text>
+<rect x="642" y="618" width="117" height="30" fill="rgb(218,232,239)" rx="1"/>
+<text x="701.5" y="639" class="label" text-anchor="middle" >0.063</text>
+<rect x="761" y="618" width="117" height="30" fill="rgb(234,243,247)" rx="1"/>
+<text x="820.5" y="639" class="label" text-anchor="middle" >0.014</text>
+<rect x="880" y="618" width="117" height="30" fill="rgb(206,223,232)" rx="1"/>
+<text x="939.5" y="639" class="label" text-anchor="middle" >0.102</text>
+<rect x="999" y="618" width="117" height="30" fill="rgb(143,179,201)" rx="1"/>
+<text x="1058.5" y="639" class="label" text-anchor="middle" >0.293</text>
+<rect x="1118" y="618" width="117" height="30" fill="rgb(215,229,237)" rx="1"/>
+<text x="1177.5" y="639" class="label" text-anchor="middle" >0.073</text>
+<text x="165" y="680" class="sub" text-anchor="start" >Light = closer; dark = farther. Scale: 0–0.40 bits. Panel A weights all 12 trials equally.</text>
+</svg>
