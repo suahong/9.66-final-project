@@ -89,17 +89,13 @@ function plot(csv){
   c.txt(115,451,"Positive = favors toothpaste; negative = favors eraser; 0 = equal probability. Human points at 0, 3, and 6 bags.","note");
   files["figure_4_semantic_statistical_conflict.svg"]=c.done();
  }
- // Figure 5: compare learning from the exact same observed counts across object sets.
+ // Figure 5: same statistical evidence, different object identities.
  {
-  const c=canvas(865,475,"Change in preference for the statistically associated object from 0 to 6 context bags");
-  const sets=["associated","neutral"].map((s,k)=>({color:sem[k],values:all.map(i=>get("AB_preference_change",i,s,"AB",6,100))}));
-  const vals=sets.flatMap(s=>s.values),min=Math.min(-20,Math.floor(Math.min(...vals.map(e=>e.lo??e.v))/10)*10-10),max=Math.max(30,Math.ceil(Math.max(...vals.map(e=>e.hi??e.v))/10)*10+10);
-  const ticks=[];for(let t=Math.ceil(min/10)*10;t<=max;t+=10)ticks.push(t);
-  c.swatch(218,29,"Associated objects",sem[0]);c.swatch(420,29,"Neutral objects",sem[1]);
-  c.txt(10,50,"Learner","axis");
-  horizontal(c,{x:200,y:60,w:615,h:310,min,max,ticks,learners:all,sets,axis:"Change in paired-object preference (percentage points)",numbers:true});
-  c.txt(200,435,"Preference = toothpaste − eraser (associated) or blue − green marble (neutral) probability.","note");
-  c.txt(200,454,"Change = preference at 6 bags minus preference at 0 bags. Numerical evidence is identical.","note");
+  const c=canvas(1160,470,"Preference trajectories under identical numerical evidence with different object sets");
+  c.txt(115,26,"A  Associated: toothbrush + toothpaste","panel");c.txt(670,26,"B  Neutral: red + blue marble","panel");
+  for(const [j,s] of ["associated","neutral"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:j===0?"Toothpaste − eraser probability (pp)":"Blue − green marble probability (pp)",series:(i,n)=>find("preference",i,s,"AB",n,100)});
+  all.forEach(i=>c.key(115+(i%3)*315,390+Math.floor(i/3)*23,i));
+  c.txt(115,451,"Positive = favors the paired object; negative = favors the third object. Identical counts; human points at 0, 3, and 6 bags.","note");
   files["figure_5_matched_semantic_learning.svg"]=c.done();
  }
  // Figure 6: one simple human alignment plot.
