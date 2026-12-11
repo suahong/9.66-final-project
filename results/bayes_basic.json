@@ -1,0 +1,19 @@
+{
+  "model": "bayes_basic",
+  "config": {
+    "n_alpha": 40,
+    "alpha_lo": 0.05,
+    "alpha_hi": 200.0,
+    "alpha_rate": 1.0,
+    "beta_resolution": 50
+  },
+  "n_hypotheses": 47040,
+  "test_counts": [
+    1,
+    0,
+    0
+  ],
+  "context_bags_sha256": "4ecbb320ba21ed6dcfc5f23c046f833d64c539c8583740fa60657ebc0feb0c5c",
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1"
+}
