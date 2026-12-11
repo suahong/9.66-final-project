@@ -1,0 +1,203 @@
+﻿trial_id,seed,semantic_condition,pattern,context_bags,draws_per_context_bag,object_A,object_B,object_C,test_observation,human_core,bag_1_A,bag_1_B,bag_1_C,bag_2_A,bag_2_B,bag_2_C,bag_3_A,bag_3_B,bag_3_C,bag_4_A,bag_4_B,bag_4_C,bag_5_A,bag_5_B,bag_5_C,bag_6_A,bag_6_B,bag_6_C,prompt
+associated_baseline_0,42,associated,baseline,0,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,,,,,,,,,,,,,,,,,,,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+neutral_baseline_0,42,neutral,baseline,0,15,Red marble,Blue marble,Green marble,Red marble,1,,,,,,,,,,,,,,,,,,,"A collection of bags contains three possible object types: Red marble, Blue marble, and Green marble. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+One object drawn from a new bag in the same collection is a red marble. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Red marble: ___%
+Blue marble: ___%
+Green marble: ___%
+Please give probabilities that sum to 100%."
+invented_baseline_0,42,invented,baseline,0,15,Sug,Wim,Zan,Sug,1,,,,,,,,,,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Sug: ___%
+Wim: ___%
+Zan: ___%
+Please give probabilities that sum to 100%."
+associated_AB_3,42,associated,AB,3,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,1,3,11,8,7,0,11,3,1,,,,,,,,,,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 3 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+associated_AB_6,42,associated,AB,6,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,1,3,11,8,7,0,11,3,1,0,1,14,6,6,3,7,6,2,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+4 | 0 | 1 | 14
+5 | 6 | 6 | 3
+6 | 7 | 6 | 2
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+associated_AC_3,42,associated,AC,3,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,1,11,3,8,0,7,11,1,3,,,,,,,,,,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 3 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 1 | 11 | 3
+2 | 8 | 0 | 7
+3 | 11 | 1 | 3
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+associated_AC_6,42,associated,AC,6,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,1,11,3,8,0,7,11,1,3,0,14,1,6,3,6,7,2,6,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 1 | 11 | 3
+2 | 8 | 0 | 7
+3 | 11 | 1 | 3
+4 | 0 | 14 | 1
+5 | 6 | 3 | 6
+6 | 7 | 2 | 6
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+associated_mixed_6,42,associated,mixed,6,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,5,3,7,7,4,4,6,4,5,7,5,3,3,6,6,2,5,8,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 5 | 3 | 7
+2 | 7 | 4 | 4
+3 | 6 | 4 | 5
+4 | 7 | 5 | 3
+5 | 3 | 6 | 6
+6 | 2 | 5 | 8
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+associated_homogeneous_6,42,associated,homogeneous,6,15,Toothbrush,Toothpaste tube,Eraser,Toothbrush,1,15,0,0,0,0,15,0,15,0,15,0,0,0,15,0,0,0,15,"A collection of bags contains three possible object types: Toothbrush, Toothpaste tube, and Eraser. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Toothbrush | Toothpaste tube | Eraser
+1 | 15 | 0 | 0
+2 | 0 | 0 | 15
+3 | 0 | 15 | 0
+4 | 15 | 0 | 0
+5 | 0 | 15 | 0
+6 | 0 | 0 | 15
+One object drawn from a new bag in the same collection is a toothbrush. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Toothbrush: ___%
+Toothpaste tube: ___%
+Eraser: ___%
+Please give probabilities that sum to 100%."
+neutral_AB_3,42,neutral,AB,3,15,Red marble,Blue marble,Green marble,Red marble,1,1,3,11,8,7,0,11,3,1,,,,,,,,,,"A collection of bags contains three possible object types: Red marble, Blue marble, and Green marble. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 3 bags. The observed counts are:
+Bag | Red marble | Blue marble | Green marble
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+One object drawn from a new bag in the same collection is a red marble. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Red marble: ___%
+Blue marble: ___%
+Green marble: ___%
+Please give probabilities that sum to 100%."
+neutral_AB_6,42,neutral,AB,6,15,Red marble,Blue marble,Green marble,Red marble,1,1,3,11,8,7,0,11,3,1,0,1,14,6,6,3,7,6,2,"A collection of bags contains three possible object types: Red marble, Blue marble, and Green marble. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Red marble | Blue marble | Green marble
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+4 | 0 | 1 | 14
+5 | 6 | 6 | 3
+6 | 7 | 6 | 2
+One object drawn from a new bag in the same collection is a red marble. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Red marble: ___%
+Blue marble: ___%
+Green marble: ___%
+Please give probabilities that sum to 100%."
+neutral_mixed_6,42,neutral,mixed,6,15,Red marble,Blue marble,Green marble,Red marble,1,5,3,7,7,4,4,6,4,5,7,5,3,3,6,6,2,5,8,"A collection of bags contains three possible object types: Red marble, Blue marble, and Green marble. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Red marble | Blue marble | Green marble
+1 | 5 | 3 | 7
+2 | 7 | 4 | 4
+3 | 6 | 4 | 5
+4 | 7 | 5 | 3
+5 | 3 | 6 | 6
+6 | 2 | 5 | 8
+One object drawn from a new bag in the same collection is a red marble. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Red marble: ___%
+Blue marble: ___%
+Green marble: ___%
+Please give probabilities that sum to 100%."
+neutral_homogeneous_6,42,neutral,homogeneous,6,15,Red marble,Blue marble,Green marble,Red marble,1,15,0,0,0,0,15,0,15,0,15,0,0,0,15,0,0,0,15,"A collection of bags contains three possible object types: Red marble, Blue marble, and Green marble. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Red marble | Blue marble | Green marble
+1 | 15 | 0 | 0
+2 | 0 | 0 | 15
+3 | 0 | 15 | 0
+4 | 15 | 0 | 0
+5 | 0 | 15 | 0
+6 | 0 | 0 | 15
+One object drawn from a new bag in the same collection is a red marble. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Red marble: ___%
+Blue marble: ___%
+Green marble: ___%
+Please give probabilities that sum to 100%."
+invented_AB_3,42,invented,AB,3,15,Sug,Wim,Zan,Sug,1,1,3,11,8,7,0,11,3,1,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 3 bags. The observed counts are:
+Bag | Sug | Wim | Zan
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Sug: ___%
+Wim: ___%
+Zan: ___%
+Please give probabilities that sum to 100%."
+invented_AB_6,42,invented,AB,6,15,Sug,Wim,Zan,Sug,1,1,3,11,8,7,0,11,3,1,0,1,14,6,6,3,7,6,2,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Sug | Wim | Zan
+1 | 1 | 3 | 11
+2 | 8 | 7 | 0
+3 | 11 | 3 | 1
+4 | 0 | 1 | 14
+5 | 6 | 6 | 3
+6 | 7 | 6 | 2
+One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Sug: ___%
+Wim: ___%
+Zan: ___%
+Please give probabilities that sum to 100%."
+invented_mixed_6,42,invented,mixed,6,15,Sug,Wim,Zan,Sug,1,5,3,7,7,4,4,6,4,5,7,5,3,3,6,6,2,5,8,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Sug | Wim | Zan
+1 | 5 | 3 | 7
+2 | 7 | 4 | 4
+3 | 6 | 4 | 5
+4 | 7 | 5 | 3
+5 | 3 | 6 | 6
+6 | 2 | 5 | 8
+One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Sug: ___%
+Wim: ___%
+Zan: ___%
+Please give probabilities that sum to 100%."
+invented_homogeneous_6,42,invented,homogeneous,6,15,Sug,Wim,Zan,Sug,1,15,0,0,0,0,15,0,15,0,15,0,0,0,15,0,0,0,15,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+You randomly draw 15 times from each of 6 bags. The observed counts are:
+Bag | Sug | Wim | Zan
+1 | 15 | 0 | 0
+2 | 0 | 0 | 15
+3 | 0 | 15 | 0
+4 | 15 | 0 | 0
+5 | 0 | 15 | 0
+6 | 0 | 0 | 15
+One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
+Sug: ___%
+Wim: ___%
+Zan: ___%
+Please give probabilities that sum to 100%."
