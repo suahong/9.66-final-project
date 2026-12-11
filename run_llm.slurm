@@ -8,12 +8,26 @@
 #SBATCH --array=0-2%1
 #SBATCH --output=llm-%A_%a.out
 
-set -euo pipefail
+set -eo pipefail
 cd "$SLURM_SUBMIT_DIR"
-source .venv/bin/activate
+
+# Initialize the working Engaging Conda environment in a noninteractive shell.
+module load miniforge/26.7.2-0
+source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate project966
+
+# Public Qwen models do not require authentication; ignore expired shared tokens.
+unset HF_TOKEN HUGGING_FACE_HUB_TOKEN
+export HF_HUB_DISABLE_IMPLICIT_TOKEN=1
+
+# Respect the cache location exported at submission, or use personal scratch.
+export HF_HOME="${HF_HOME:-$HOME/orcd/scratch/huggingface}"
+mkdir -p "$HF_HOME"
 export PYTHONUNBUFFERED=1
-export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}"
 export TOKENIZERS_PARALLELISM=false
+echo "Python: $(command -v python)"
+python --version
+echo "HF_HOME: $HF_HOME"
 
 models=(small medium large)
 model="${models[$SLURM_ARRAY_TASK_ID]}"
