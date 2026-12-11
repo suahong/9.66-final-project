@@ -69,7 +69,7 @@ For already cached models:
 
     sbatch run_llm.slurm --local-files-only
 
-The array runs at most one model concurrently. The default partition is ou_bcs_low (preemptable); if available, use sbatch -p ou_bcs_normal run_llm.slurm for non-preemptable production runs. The default job requests one GPU, 32 GB host RAM, four CPUs, and one hour per model. These are starting requests, not verified partition limits. The 7B model needs about 15 GB of GPU memory for 16-bit weights alone; aim for a 24 GB or larger GPU. Host RAM (--mem) is not VRAM. Adjust the partition, time, memory, or GPU type according to actual cluster policies.
+The array runs at most one model concurrently. The default partition is ou_bcs_normal (non-preemptable); if needed, use sbatch -p ou_bcs_low run_llm.slurm for preemptable runs. The default job requests one GPU, 32 GB host RAM, four CPUs, and one hour per model. These are starting requests, not verified partition limits. The 7B model needs about 15 GB of GPU memory for 16-bit weights alone; aim for a 24 GB or larger GPU. Host RAM (--mem) is not VRAM. Adjust the partition, time, memory, or GPU type according to actual cluster policies.
 
 ## Results
 
