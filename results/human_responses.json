@@ -1,0 +1,17 @@
+{
+  "model": "human",
+  "source": "Google Forms export",
+  "submissions": 15,
+  "trials_per_submission": 12,
+  "rows": 180,
+  "trial_mapping": "human_survey.csv in question order; verified against create_google_form.gs",
+  "participant_ids": "Randomly assigned; submission order and timestamps omitted",
+  "consent_recorded": "No consent values were present in the export; consent status cannot be established from this file.",
+  "response_status": {
+    "exact": 159,
+    "rounding": 17,
+    "invalid": 4
+  },
+  "probability_conversion": "Raw percentages retained. Exact totals divided by 100; totals within 1 percentage point of 100 normalized by their sum and flagged rounding. Other totals flagged invalid and p_A/p_B/p_C left blank. No trials or participants deleted. This is a provisional cleaning convention, not a finalized exclusion policy.",
+  "privacy": "No timestamps, names, email addresses, or free-text responses included. Verify consent and course data-sharing requirements before analysis or redistribution."
+}
