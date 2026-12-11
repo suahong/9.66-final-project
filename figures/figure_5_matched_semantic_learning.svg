@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="475" viewBox="0 0 865 475" role="img"><title>Change in preference for the statistically associated object from 0 to 6 context bags</title><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#202b38}.axis{font-size:15px}.tick{font-size:13px;fill:#465463}.panel{font-size:16px;font-weight:bold}.legend{font-size:13px}.note{font-size:12px;fill:#526071}</style>
+<rect x="218" y="18" width="16" height="11" fill="#7659A5" rx="1"/>
+<text x="241" y="29" class="legend" text-anchor="start" >Associated objects</text>
+<rect x="420" y="18" width="16" height="11" fill="#25877F" rx="1"/>
+<text x="443" y="29" class="legend" text-anchor="start" >Neutral objects</text>
+<text x="10" y="50" class="axis" text-anchor="start" >Learner</text>
+<line x1="200" y1="60" x2="200" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="200" y="390" class="tick" text-anchor="middle" >-30</text>
+<line x1="276.875" y1="60" x2="276.875" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="276.875" y="390" class="tick" text-anchor="middle" >-20</text>
+<line x1="353.75" y1="60" x2="353.75" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="353.75" y="390" class="tick" text-anchor="middle" >-10</text>
+<line x1="430.625" y1="60" x2="430.625" y2="370" stroke="#8996a4" stroke-width="1.35"/>
+<text x="430.625" y="390" class="tick" text-anchor="middle" >0</text>
+<line x1="507.5" y1="60" x2="507.5" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="507.5" y="390" class="tick" text-anchor="middle" >10</text>
+<line x1="584.375" y1="60" x2="584.375" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="584.375" y="390" class="tick" text-anchor="middle" >20</text>
+<line x1="661.25" y1="60" x2="661.25" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="661.25" y="390" class="tick" text-anchor="middle" >30</text>
+<line x1="738.125" y1="60" x2="738.125" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="738.125" y="390" class="tick" text-anchor="middle" >40</text>
+<line x1="815" y1="60" x2="815" y2="370" stroke="#e3e8ee" stroke-width="1"/>
+<text x="815" y="390" class="tick" text-anchor="middle" >50</text>
+<line x1="200" y1="370" x2="815" y2="370" stroke="#8996a4" stroke-width="1"/>
+<line x1="200" y1="60" x2="200" y2="370" stroke="#8996a4" stroke-width="1"/>
+<text x="189" y="89.833" class="tick" text-anchor="end" >Human</text>
+<rect x="430.625" y="67.833" width="43.982" height="16" fill="#7659A5" rx="1"/>
+<line x1="414.738" y1="75.833" x2="542.772" y2="75.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="414.738" y1="71.833" x2="414.738" y2="79.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="542.772" y1="71.833" x2="542.772" y2="79.833" stroke="#273343" stroke-width="1.4"/>
+<text x="547.772" y="79.833" class="note" text-anchor="start" >5.7</text>
+<rect x="430.625" y="87.833" width="94.577" height="16" fill="#25877F" rx="1"/>
+<line x1="463.69" y1="95.833" x2="593.6" y2="95.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="463.69" y1="91.833" x2="463.69" y2="99.833" stroke="#273343" stroke-width="1.4"/>
+<line x1="593.6" y1="91.833" x2="593.6" y2="99.833" stroke="#273343" stroke-width="1.4"/>
+<text x="598.6" y="99.833" class="note" text-anchor="start" >12.3</text>
+<text x="189" y="141.5" class="tick" text-anchor="end" >Bayes basic</text>
+<rect x="430.625" y="119.5" width="30.77" height="16" fill="#7659A5" rx="1"/>
+<text x="466.395" y="131.5" class="note" text-anchor="start" >4.0</text>
+<rect x="430.625" y="139.5" width="30.77" height="16" fill="#25877F" rx="1"/>
+<text x="466.395" y="151.5" class="note" text-anchor="start" >4.0</text>
+<text x="189" y="193.167" class="tick" text-anchor="end" >Bayes pairs</text>
+<rect x="430.625" y="171.167" width="44.808" height="16" fill="#7659A5" rx="1"/>
+<text x="480.433" y="183.167" class="note" text-anchor="start" >5.8</text>
+<rect x="430.625" y="191.167" width="44.808" height="16" fill="#25877F" rx="1"/>
+<text x="480.433" y="203.167" class="note" text-anchor="start" >5.8</text>
+<text x="189" y="244.833" class="tick" text-anchor="end" >Qwen2.5-0.5B-Instruct</text>
+<rect x="421.037" y="222.833" width="9.588" height="16" fill="#7659A5" rx="1"/>
+<text x="416.037" y="234.833" class="note" text-anchor="end" >-1.2</text>
+<rect x="430.625" y="242.833" width="4.347" height="16" fill="#25877F" rx="1"/>
+<text x="439.972" y="254.833" class="note" text-anchor="start" >0.6</text>
+<text x="189" y="296.5" class="tick" text-anchor="end" >Qwen2.5-3B-Instruct</text>
+<rect x="326.986" y="274.5" width="103.639" height="16" fill="#7659A5" rx="1"/>
+<text x="321.986" y="286.5" class="note" text-anchor="end" >-13.5</text>
+<rect x="430.625" y="294.5" width="255.059" height="16" fill="#25877F" rx="1"/>
+<text x="690.684" y="306.5" class="note" text-anchor="start" >33.2</text>
+<text x="189" y="348.167" class="tick" text-anchor="end" >Qwen2.5-7B-Instruct</text>
+<rect x="430.625" y="326.167" width="132.649" height="16" fill="#7659A5" rx="1"/>
+<text x="568.274" y="338.167" class="note" text-anchor="start" >17.3</text>
+<rect x="430.625" y="346.167" width="129.22" height="16" fill="#25877F" rx="1"/>
+<text x="564.845" y="358.167" class="note" text-anchor="start" >16.8</text>
+<text x="507.5" y="415" class="axis" text-anchor="middle" >Change in paired-object preference (percentage points)</text>
+<text x="200" y="435" class="note" text-anchor="start" >Preference = toothpaste − eraser (associated) or blue − green marble (neutral) probability.</text>
+<text x="200" y="454" class="note" text-anchor="start" >Change = preference at 6 bags minus preference at 0 bags. Numerical evidence is identical.</text>
+</svg>
