@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img"><title>Mean divergence from true predictive distributions</title><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#202b38}.axis{font-size:15px}.tick{font-size:13px;fill:#465463}.panel{font-size:16px;font-weight:bold}.legend{font-size:13px}.note{font-size:12px;fill:#526071}</style>
+<line x1="100" y1="330" x2="805" y2="330" stroke="#8996a4" stroke-width="1.4"/>
+<text x="91" y="334" class="tick" text-anchor="end" >0</text>
+<line x1="100" y1="280" x2="805" y2="280" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="284" class="tick" text-anchor="end" >0.05</text>
+<line x1="100" y1="230" x2="805" y2="230" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="234" class="tick" text-anchor="end" >0.1</text>
+<line x1="100" y1="180" x2="805" y2="180" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="184" class="tick" text-anchor="end" >0.15</text>
+<line x1="100" y1="130" x2="805" y2="130" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="134" class="tick" text-anchor="end" >0.2</text>
+<line x1="100" y1="80" x2="805" y2="80" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="84" class="tick" text-anchor="end" >0.25</text>
+<line x1="100" y1="30" x2="805" y2="30" stroke="#e3e8ee" stroke-width="1"/>
+<text x="91" y="34" class="tick" text-anchor="end" >0.3</text>
+<line x1="100" y1="30" x2="100" y2="330" stroke="#8996a4" stroke-width="1"/>
+<line x1="100" y1="330" x2="805" y2="330" stroke="#8996a4" stroke-width="1"/>
+<line x1="100" y1="330" x2="100" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="100" y="350" class="tick" text-anchor="middle" >0</text>
+<line x1="217.5" y1="330" x2="217.5" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="217.5" y="350" class="tick" text-anchor="middle" >1</text>
+<line x1="335" y1="330" x2="335" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="335" y="350" class="tick" text-anchor="middle" >2</text>
+<line x1="452.5" y1="330" x2="452.5" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="452.5" y="350" class="tick" text-anchor="middle" >3</text>
+<line x1="570" y1="330" x2="570" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="570" y="350" class="tick" text-anchor="middle" >4</text>
+<line x1="687.5" y1="330" x2="687.5" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="687.5" y="350" class="tick" text-anchor="middle" >5</text>
+<line x1="805" y1="330" x2="805" y2="335" stroke="#8996a4" stroke-width="1"/>
+<text x="805" y="350" class="tick" text-anchor="middle" >6</text>
+<text x="452.5" y="375" class="axis" text-anchor="middle" >Number of context bags</text>
+<text x="40" y="180" class="axis" text-anchor="middle" transform="rotate(-90 40 180)">Divergence from true predictions (JSD, bits)</text>
+<path d="M100 202.206 L217.5 267.156 L335 278.286 L452.5 287.384 L570 291.465 L687.5 298.801 L805 303.898" fill="none" stroke="#0072B2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="100" cy="202.206" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="217.5" cy="267.156" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="335" cy="278.286" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="452.5" cy="287.384" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="570" cy="291.465" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="687.5" cy="298.801" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<circle cx="805" cy="303.898" r="3.3" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<path d="M100 195.467 L217.5 257.684 L335 271.738 L452.5 283.312 L570 292.273 L687.5 300.035 L805 305.803" fill="none" stroke="#56B4E9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<circle cx="100" cy="195.467" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="217.5" cy="257.684" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="335" cy="271.738" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="452.5" cy="283.312" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="570" cy="292.273" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="687.5" cy="300.035" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<circle cx="805" cy="305.803" r="3.3" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<path d="M100 225.935 L217.5 219.086 L335 223.809 L452.5 224.442 L570 226.251 L687.5 225.851 L805 226.825" fill="none" stroke="#009E73" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100" cy="225.935" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="217.5" cy="219.086" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="335" cy="223.809" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="452.5" cy="224.442" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="570" cy="226.251" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="687.5" cy="225.851" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<circle cx="805" cy="226.825" r="3.3" fill="#009E73" stroke="white" stroke-width=".8"/>
+<path d="M100 171.343 L217.5 65.984 L335 120.815 L452.5 118.261 L570 123.991 L687.5 108.459 L805 129.686" fill="none" stroke="#D55E00" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100" cy="171.343" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="217.5" cy="65.984" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="335" cy="120.815" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="452.5" cy="118.261" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="570" cy="123.991" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="687.5" cy="108.459" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<circle cx="805" cy="129.686" r="3.3" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<path d="M100 159.945 L217.5 147.393 L335 212.698 L452.5 171.708 L570 154.059 L687.5 164.78 L805 188.814" fill="none" stroke="#8E5AA9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100" cy="159.945" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="217.5" cy="147.393" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="335" cy="212.698" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="452.5" cy="171.708" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="570" cy="154.059" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="687.5" cy="164.78" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<circle cx="805" cy="188.814" r="3.3" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<line x1="100" y1="216.31" x2="100" y2="198.069" stroke="#202020" stroke-width="1.4"/>
+<line x1="96" y1="216.31" x2="104" y2="216.31" stroke="#202020" stroke-width="1.4"/>
+<line x1="96" y1="198.069" x2="104" y2="198.069" stroke="#202020" stroke-width="1.4"/>
+<circle cx="100" cy="207.89" r="5" fill="#202020" stroke="white" stroke-width=".8"/>
+<line x1="805" y1="315.689" x2="805" y2="263.563" stroke="#202020" stroke-width="1.4"/>
+<line x1="801" y1="315.689" x2="809" y2="315.689" stroke="#202020" stroke-width="1.4"/>
+<line x1="801" y1="263.563" x2="809" y2="263.563" stroke="#202020" stroke-width="1.4"/>
+<circle cx="805" cy="294.125" r="5" fill="#202020" stroke="white" stroke-width=".8"/>
+<line x1="100" y1="391" x2="125" y2="391" stroke="#202020" stroke-width="2.4"/>
+<circle cx="112.5" cy="391" r="3.8" fill="#202020" stroke="white" stroke-width=".8"/>
+<text x="132" y="395" class="legend" text-anchor="start" >Human</text>
+<line x1="350" y1="391" x2="375" y2="391" stroke="#0072B2" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="362.5" cy="391" r="3.8" fill="#0072B2" stroke="white" stroke-width=".8"/>
+<text x="382" y="395" class="legend" text-anchor="start" >Bayes basic</text>
+<line x1="600" y1="391" x2="625" y2="391" stroke="#56B4E9" stroke-width="2.4" stroke-dasharray="2 3"/>
+<circle cx="612.5" cy="391" r="3.8" fill="#56B4E9" stroke="white" stroke-width=".8"/>
+<text x="632" y="395" class="legend" text-anchor="start" >Bayes pairs</text>
+<line x1="100" y1="414" x2="125" y2="414" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="112.5" cy="414" r="3.8" fill="#009E73" stroke="white" stroke-width=".8"/>
+<text x="132" y="418" class="legend" text-anchor="start" >Qwen2.5-0.5B-Instruct</text>
+<line x1="350" y1="414" x2="375" y2="414" stroke="#D55E00" stroke-width="2.4"/>
+<circle cx="362.5" cy="414" r="3.8" fill="#D55E00" stroke="white" stroke-width=".8"/>
+<text x="382" y="418" class="legend" text-anchor="start" >Qwen2.5-3B-Instruct</text>
+<line x1="600" y1="414" x2="625" y2="414" stroke="#8E5AA9" stroke-width="2.4"/>
+<circle cx="612.5" cy="414" r="3.8" fill="#8E5AA9" stroke="white" stroke-width=".8"/>
+<text x="632" y="418" class="legend" text-anchor="start" >Qwen2.5-7B-Instruct</text>
+<text x="100" y="455" class="note" text-anchor="start" >Mean across 7 conditions. Human points at 0 and 6 bags only; lower values indicate closer predictions.</text>
+</svg>
