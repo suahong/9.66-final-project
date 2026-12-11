@@ -1,6 +1,6 @@
 /**
  * Create a draft Google Form and linked response spreadsheet from the
- * seed-42 human_survey.csv stimuli (17 tasks, 51 probability fields).
+ * seed-42 human_survey.csv stimuli (12 tasks, 36 probability fields).
  *
  * Paste into https://script.google.com/ and run createSurvey once.
  * Each run creates a NEW unpublished form and spreadsheet.
@@ -17,8 +17,7 @@ const CONSENT_TEXT = [
 
 const OBJECTS = {
   associated: ['Toothbrush', 'Toothpaste tube', 'Eraser'],
-  neutral: ['Red marble', 'Blue marble', 'Green marble'],
-  invented: ['Sug', 'Wim', 'Zan']
+  neutral: ['Red marble', 'Blue marble', 'Green marble']
 };
 
 // Counts copied from human_survey.csv, seed 42, 15 draws per bag.
@@ -35,7 +34,6 @@ const DATA = {
 const TRIALS = [
   ['associated','baseline',0],
   ['neutral','baseline',0],
-  ['invented','baseline',0],
   ['associated','AB',3],
   ['associated','AB',6],
   ['associated','AC',3],
@@ -45,11 +43,7 @@ const TRIALS = [
   ['neutral','AB',3],
   ['neutral','AB',6],
   ['neutral','mixed',6],
-  ['neutral','homogeneous',6],
-  ['invented','AB',3],
-  ['invented','AB',6],
-  ['invented','mixed',6],
-  ['invented','homogeneous',6]
+  ['neutral','homogeneous',6]
 ];
 
 function createSurvey() {
@@ -63,7 +57,7 @@ function createSurvey() {
     'All draws are random and with replacement: after each draw, the object is returned to the same bag.',
     'For every prediction, imagine drawing again from the test bag after observing exactly one object from it.',
     'Some questions provide observations from other bags in the same collection. Unless explicitly described as a follow-up, each question concerns a new, independent collection and a new test bag.',
-    'You will make 17 predictions. For each, enter three numbers from 0 to 100 that add up to 100. For example, 50, 30, and 20. Enter numbers only, without percent signs.',
+    'You will make 12 predictions. For each, enter three numbers from 0 to 100 that add up to 100. For example, 50, 30, and 20. Enter numbers only, without percent signs.',
     'There is no feedback during the survey. Please make your own best estimates and do not revise earlier responses after seeing later questions.'
   ].join('\n\n'));
   form.setCollectEmail(false);
@@ -146,7 +140,7 @@ function createSurvey() {
   notes.getRange(1,1,6,2).setValues([
     ['Item','Note'],
     ['Stimuli','human_survey.csv; seed 42; 15 draws per context bag'],
-    ['Order','Fixed CSV order; 17 predictions; paired follow-ups consecutive'],
+    ['Order','Fixed CSV order; 12 predictions; paired follow-ups consecutive'],
     ['Probability validation','Each field must be 0–100; Google Forms cannot enforce the sum across three separate fields. Check sums before analysis.'],
     ['Exclusion policy','Decide how to handle invalid totals, missing data, and ineligible responses before looking at results.'],
     ['Data privacy','Keep raw participant responses and the linked response spreadsheet private. Do not upload identifying responses to the public GitHub repository.']
@@ -164,7 +158,7 @@ function createSurvey() {
 }
 
 function validateStimuli() {
-  if (TRIALS.length !== 17) throw new Error('Expected 17 prediction tasks.');
+  if (TRIALS.length !== 12) throw new Error('Expected 12 prediction tasks.');
   Object.keys(DATA).filter(k => k !== 'baseline').forEach(k => {
     if (DATA[k].length !== 6) throw new Error('Expected six bags: ' + k);
     DATA[k].forEach(r => {
