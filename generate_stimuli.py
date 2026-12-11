@@ -56,7 +56,7 @@ def generate(seed=42, draws=15):
                                  count_C=int(counts[2]), n_draws=draws))
 
     # One row per prediction task, with six bag slots (unused slots blank).
-    # All 27 configurations are exported, with a flag for the 17-question survey.
+    # All 27 configurations are exported, with a flag for the 12-question survey.
     trials = []
     def add_trial(semantic, pattern, n_bags):
         a, b, c = OBJECTS[semantic]
@@ -64,6 +64,8 @@ def generate(seed=42, draws=15):
             pattern not in ('mixed', 'homogeneous') or n_bags == 6)
         if pattern == 'baseline':
             use_human = True
+        # Invented objects are reserved for LLM-only testing.
+        use_human = use_human and semantic != 'invented'
         row = dict(trial_id=f'{semantic}_{pattern}_{n_bags}', seed=seed,
                    semantic_condition=semantic, pattern=pattern,
                    context_bags=n_bags, draws_per_context_bag=draws,
