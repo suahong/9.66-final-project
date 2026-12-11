@@ -1,119 +1,120 @@
-// Node.js >=18; run node plot_results.js after node analyze_results.js.
+// Node.js >=18; run node analyze_results.js followed by node plot_results.js.
 const fs=require("node:fs"),path=require("node:path");
 function plot(csv){
-  const [h,...r]=csv.trim().split(/\r?\n/).map(x=>x.split(","));
-  const rows=r.map(a=>Object.fromEntries(h.map((k,i)=>[k,a[i]])));
-  const names=["Human","Bayes basic","Bayes pairs","Qwen 0.5B","Qwen 3B","Qwen 7B"],short=["Human","Basic","Pairs","0.5B","3B","7B"];
-  const colors=["#20242b","#64748b","#96713b","#5194c2","#008779","#7956a4"],objs=["#0072B2","#009E73","#D55E00"],sem=["#7855a3","#288c85"];
-  const conditions=[["associated","AB"],["associated","AC"],["neutral","AB"],["associated","mixed"],["neutral","mixed"],["associated","homogeneous"],["neutral","homogeneous"]];
-  const ss=["associated","neutral"], ns=[0,1,2,3,4,5,6], files={};
-  const find=(m,i,s,t,n,scale=1)=>{const a=rows.find(x=>x.metric===m&&x.learner===names[i]&&x.semantic===s&&x.pattern===t&&Number(x.n_bags)===n);if(!a)return null;return {v:+a.value*scale,...(a.ci_low!==""?{lo:+a.ci_low*scale,hi:+a.ci_high*scale}:{})};};
-  const must=(...a)=>{const v=find(...a);if(!v)throw Error("Missing metric "+a.join(" "));return v;};
-  const f=x=>Number(x.toFixed(3)), esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-  function canvas(w,h,title,sub){
-    const a=[`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img"><title>${esc(title)}</title><desc>${esc(sub)}</desc><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#263244}.title{font-size:25px;font-weight:700}.sub{font-size:13px;fill:#526071}.panel{font-size:16px;font-weight:700}.label{font-size:13px}.tick{font-size:11px;fill:#596575}.tiny{font-size:10px;fill:#465467}</style>`];
-    const add=s=>a.push(s);
-    const txt=(x,y,s,cls="label",anchor="start",extra="")=>add(`<text x="${f(x)}" y="${f(y)}" class="${cls}" text-anchor="${anchor}" ${extra}>${esc(s)}</text>`);
-    const line=(x,y,X,Y,col="#dce2e9",width=1,dash="")=>add(`<line x1="${f(x)}" y1="${f(y)}" x2="${f(X)}" y2="${f(Y)}" stroke="${col}" stroke-width="${width}"${dash?` stroke-dasharray="${dash}"`:""}/>`);
-    const rect=(x,y,w,h,col)=>add(`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(Math.max(0,h))}" fill="${col}" rx="1"/>`);
-    const dot=(x,y,col,r=3.2)=>add(`<circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${col}" stroke="white" stroke-width=".65"/>`);
-    const path=(pts,col,dash="")=>{if(pts.length>1)add(`<path d="${pts.map(([x,y],i)=>`${i?"L":"M"}${f(x)} ${f(y)}`).join(" ")}" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"${dash?` stroke-dasharray="${dash}"`:""}/>`);};
-    const err=(x,y,z,col)=>{line(x,y,x,z,col,1.25);line(x-3,y,x+3,y,col,1.25);line(x-3,z,x+3,z,col,1.25);};
-    const legend=(x,y,items,step=145)=>items.forEach(([label,col,dash],i)=>{line(x+i*step,y-4,x+19+i*step,y-4,col,2.5,dash);dot(x+9+i*step,y-4,col,3);txt(x+25+i*step,y,label);});
-    txt(25,35,title,"title");txt(25,57,sub,"sub");
-    return {txt,line,rect,dot,path,err,legend,done:()=>a.join("\n")+"\n</svg>\n"};
+ const [header,...lines]=csv.trim().split(/\r?\n/).map(l=>l.split(","));
+ const rows=lines.map(r=>Object.fromEntries(header.map((k,i)=>[k,r[i]])));
+ const names=["Human","Bayes basic","Bayes pairs","Qwen2.5-0.5B-Instruct","Qwen2.5-3B-Instruct","Qwen2.5-7B-Instruct"];
+ const keys=["Human","Bayes basic","Bayes pairs","Qwen 0.5B","Qwen 3B","Qwen 7B"];
+ const colors=["#202020","#0072B2","#56B4E9","#009E73","#D55E00","#8E5AA9"],dashes=["","6 4","2 3","","",""];
+ const pair=["#3976A8","#D48742"],sem=["#7659A5","#25877F"],ns=[0,1,2,3,4,5,6];
+ const find=(metric,i,s,p,n,scale=1)=>{const r=rows.find(x=>x.metric===metric&&x.learner===keys[i]&&x.semantic===s&&x.pattern===p&&+x.n_bags===n);if(!r)return null;return {v:+r.value*scale,...(r.ci_low!==""?{lo:+r.ci_low*scale,hi:+r.ci_high*scale}:{})};};
+ const get=(...args)=>{const r=find(...args);if(!r||!Number.isFinite(r.v))throw Error("Missing metric: "+args.join(" "));return r;};
+ const f=x=>+x.toFixed(3),esc=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+ function canvas(w,h,desc){
+  const a=[`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img"><title>${esc(desc)}</title><rect width="100%" height="100%" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#202b38}.axis{font-size:15px}.tick{font-size:13px;fill:#465463}.panel{font-size:16px;font-weight:bold}.legend{font-size:13px}.note{font-size:12px;fill:#526071}</style>`];
+  const add=s=>a.push(s),txt=(x,y,s,cls="axis",anchor="start",extra="")=>add(`<text x="${f(x)}" y="${f(y)}" class="${cls}" text-anchor="${anchor}" ${extra}>${esc(s)}</text>`),
+  line=(x,y,X,Y,color="#dce2e8",width=1,dash="")=>add(`<line x1="${f(x)}" y1="${f(y)}" x2="${f(X)}" y2="${f(Y)}" stroke="${color}" stroke-width="${width}"${dash?` stroke-dasharray="${dash}"`:""}/>`),
+  rect=(x,y,w,h,c)=>add(`<rect x="${f(x)}" y="${f(y)}" width="${f(Math.max(0,w))}" height="${f(Math.max(0,h))}" fill="${c}" rx="1"/>`),
+  dot=(x,y,c,r=4)=>add(`<circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${c}" stroke="white" stroke-width=".8"/>`),
+  path=(pts,c,dash)=>{if(pts.length>1)add(`<path d="${pts.map(([x,y],i)=>`${i?"L":"M"}${f(x)} ${f(y)}`).join(" ")}" fill="none" stroke="${c}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"${dash?` stroke-dasharray="${dash}"`:""}/>`);},
+  herr=(lo,hi,y,c="#273343")=>{line(lo,y,hi,y,c,1.4);line(lo,y-4,lo,y+4,c,1.4);line(hi,y-4,hi,y+4,c,1.4);},
+  verr=(x,lo,hi,c)=>{line(x,lo,x,hi,c,1.4);line(x-4,lo,x+4,lo,c,1.4);line(x-4,hi,x+4,hi,c,1.4);},
+  swatch=(x,y,label,c)=>{rect(x,y-11,16,11,c);txt(x+23,y,label,"legend");},
+  key=(x,y,i)=>{line(x,y-4,x+25,y-4,colors[i],2.4,dashes[i]);dot(x+12.5,y-4,colors[i],3.8);txt(x+32,y,names[i],"legend");};
+  return {txt,line,rect,dot,path,herr,verr,swatch,key,done:()=>a.join("\n")+"\n</svg>\n"};
+ }
+ function horizontal(c,{x,y,w,h,min,max,ticks,learners,sets,axis,showNames=true,fmt=v=>Math.abs(v)<.05?"0":v.toFixed(1),numbers=false}){
+  const X=v=>x+(v-min)/(max-min)*w,dy=h/learners.length;
+  for(const t of ticks){c.line(X(t),y,X(t),y+h,t===0?"#8996a4":"#e3e8ee",t===0?1.35:1);c.txt(X(t),y+h+20,t,"tick","middle");}
+  c.line(x,y+h,x+w,y+h,"#8996a4");c.line(x,y,x,y+h,"#8996a4");
+  learners.forEach((i,k)=>{
+   const mid=y+(k+.5)*dy;if(showNames)c.txt(x-11,mid+4,names[i],"tick","end");
+   sets.forEach((s,j)=>{const e=s.values[k],barH=sets.length===1?23:16,yy=mid+(j-(sets.length-1)/2)*(barH+4),cl=s.color??colors[i];c.rect(Math.min(X(0),X(e.v)),yy-barH/2,Math.abs(X(e.v)-X(0)),barH,cl);
+   if(e.lo!==undefined)c.herr(X(e.lo),X(e.hi),yy);
+   if(numbers){const pos=e.v>=0?Math.max(e.v,e.hi??e.v):Math.min(e.v,e.lo??e.v);c.txt(X(pos)+(e.v>=0?5:-5),yy+4,fmt(e.v),"note",e.v>=0?"start":"end");}
+   });
+  });
+  c.txt(x+w/2,y+h+45,axis,"axis","middle");
+ }
+ function trajectory(c,{x,y,w,h,min,max,ticks,axis,series,showY=true}){
+  const X=n=>x+w*n/6,Y=v=>y+h-(v-min)/(max-min)*h;
+  ticks.forEach(t=>{c.line(x,Y(t),x+w,Y(t),t===0?"#8996a4":"#e3e8ee",t===0?1.4:1,t===0&&min<0?"5 4":"");c.txt(x-9,Y(t)+4,t,"tick","end");});
+  c.line(x,y,x,y+h,"#8996a4");c.line(x,y+h,x+w,y+h,"#8996a4");
+  ns.forEach(n=>{c.line(X(n),y+h,X(n),y+h+5,"#8996a4");c.txt(X(n),y+h+20,n,"tick","middle");});
+  c.txt(x+w/2,y+h+45,"Number of context bags","axis","middle");
+  if(showY)c.txt(x-60,y+h/2,axis,"axis","middle",`transform="rotate(-90 ${x-60} ${y+h/2})"`);
+  for(const i of [1,2,3,4,5,0]){
+   const pts=ns.map(n=>[n,series(i,n)]).filter(a=>a[1]);
+   if(i!==0)c.path(pts.map(([n,e])=>[X(n),Y(e.v)]),colors[i],dashes[i]);
+   for(const [n,e] of pts){if(e.lo!==undefined)c.verr(X(n),Y(e.lo),Y(e.hi),colors[i]);c.dot(X(n),Y(e.v),colors[i],i===0?5:3.3);}
   }
-  function axes(c,x,y,w,h,min,max,ticks,xt=[],showY=true){
-    const X=n=>x+n*w/6,Y=v=>y+h-(v-min)*h/(max-min);
-    for(const t of ticks){c.line(x,Y(t),x+w,Y(t),t===0?"#a5afbb":"#e0e6ec",t===0?1.25:1);if(showY)c.txt(x-6,Y(t)+4,t,"tick","end");}
-    c.line(x,y,x,y+h,"#9aa6b2");c.line(x,y+h,x+w,y+h,"#9aa6b2");
-    for(const n of xt){c.line(X(n),y+h,X(n),y+h+4,"#9aa6b2");c.txt(X(n),y+h+16,n,"tick","middle");}
-    return {X,Y};
+ }
+ const all=[0,1,2,3,4,5],files={};
+ // Figure 1: raw probability of repeating the object. Two panels, shared learner rows.
+ {
+  const c=canvas(1060,475,"Probability of drawing the observed object again after 6 context bags");
+  c.txt(200,26,"A  Associated objects","panel");c.txt(650,26,"B  Neutral objects","panel");
+  c.swatch(310,54,"Evenly mixed bags",pair[0]);c.swatch(505,54,"Homogeneous bags",pair[1]);
+  for(const [j,s] of ["associated","neutral"].entries()){
+   horizontal(c,{x:j===0?200:650,y:78,w:375,h:310,min:0,max:100,ticks:[0,25,50,75,100],learners:all,sets:["mixed","homogeneous"].map((p,k)=>({color:pair[k],values:all.map(i=>get("p_A",i,s,p,6,100))})),axis:j===0?"Probability of another toothbrush (%)":"Probability of another red marble (%)",showNames:j===0});
   }
-  function series(c,a,points,col,connect=true,dash="",r=3){
-    const pts=points.filter(x=>x[1]);if(connect)c.path(pts.map(([n,e])=>[a.X(n),a.Y(e.v)]),col,dash);
-    for(const [n,e] of pts){if(e.lo!==undefined)c.err(a.X(n),a.Y(e.lo),a.Y(e.hi),col);c.dot(a.X(n),a.Y(e.v),col,r);}
+  c.txt(10,68,"Learner","axis");c.txt(200,461,"Human bars: mean ± 95% participant-bootstrap confidence interval (N = 15).","note");
+  files["figure_1_homogeneous_vs_mixed.svg"]=c.done();
+ }
+ // Figure 2: same 7 conditions for all points. Human observations only at 0 and 6.
+ {
+  const c=canvas(860,470,"Mean divergence from true predictive distributions");
+  trajectory(c,{x:100,y:30,w:705,h:300,min:0,max:.3,ticks:[0,.05,.1,.15,.2,.25,.3],axis:"Divergence from true predictions (JSD, bits)",series:(i,n)=>find("oracle_jsd",i,"all","all",n)});
+  all.forEach(i=>c.key(100+(i%3)*250,395+Math.floor(i/3)*23,i));
+  c.txt(100,455,"Mean across 7 conditions. Human points at 0 and 6 bags only; lower values indicate closer predictions.","note");
+  files["figure_2_divergence_from_true_predictions.svg"]=c.done();
+ }
+ // Figure 3: directly display probabilities for the alternatives; A is intentionally omitted.
+ {
+  const c=canvas(1060,475,"Predicted probabilities before observing context bags");
+  c.txt(200,27,"A  After drawing a toothbrush","panel");c.txt(650,27,"B  After drawing a red marble","panel");
+  c.swatch(200,54,"Toothpaste",pair[0]);c.swatch(365,54,"Eraser",pair[1]);c.swatch(650,54,"Blue marble",pair[0]);c.swatch(815,54,"Green marble",pair[1]);
+  for(const [j,s] of ["associated","neutral"].entries()){
+   horizontal(c,{x:j===0?200:650,y:78,w:375,h:310,min:0,max:60,ticks:[0,15,30,45,60],learners:all,sets:["B","C"].map((p,k)=>({color:pair[k],values:all.map(i=>get("p_"+p,i,s,"AB",0,100))})),axis:"Predicted probability (%)",showNames:j===0});
   }
-  function bars(c,x,y,w,h,min,max,ticks,labels,sets,fmt=v=>Math.abs(v)<.05?"0.0":v.toFixed(1)){
-    const a=axes(c,x,y,w,h,min,max,ticks),g=w/labels.length,bw=Math.min(48,g*.67/sets.length);
-    labels.forEach((l,i)=>{
-      const mid=x+(i+.5)*g;c.txt(mid,y+h+19,l,"tick","middle");
-      sets.forEach((s,j)=>{const e=s.values[i],xx=mid+(j-(sets.length-1)/2)*(bw+4),base=a.Y(0),v=a.Y(e.v);c.rect(xx-bw/2,Math.min(base,v),bw,Math.abs(base-v),s.color);
-        if(e.lo!==undefined)c.err(xx,a.Y(e.lo),a.Y(e.hi),"#253244");const edge=e.v>=0?Math.max(e.v,e.hi??e.v):Math.min(e.v,e.lo??e.v);c.txt(xx,a.Y(edge)+(e.v>=0?-6:13),fmt(e.v),"tiny","middle");
-      });
-    });
-  }
-  const grouped=(m,t,n)=>ss.map((s,j)=>({color:sem[j],values:names.map((_,i)=>must(m,i,s,t,n,100))}));
-  // 1: raw prediction trajectories. Each column is a learner, each row a condition.
-  {
-    const c=canvas(1470,1240,"Figure 1 | Predictive distributions across evidence levels","Object A is the observed object. Human points: mean and pointwise 95% participant-bootstrap intervals (N = 15).");
-    c.legend(170,85,[["A: observed",objs[0]],["B",objs[1]],["C",objs[2]]],155);
-    c.txt(18,112,"Probability (%)","sub");
-    names.forEach((n,i)=>c.txt(165+i*210+90,112,n,"panel","middle"));
-    conditions.forEach(([s,t],j)=>{
-      c.txt(15,155+j*152,s==="associated"?"Associated":"Neutral");
-      c.txt(15,173+j*152,t);
-      names.forEach((_,i)=>{const a=axes(c,165+i*210,130+j*152,180,111,0,100,[0,50,100],[0,3,6],i===0);["A","B","C"].forEach((k,z)=>series(c,a,ns.map(n=>[n,find("p_"+k,i,s,t,n,100)]),objs[z],i!==0,"",i===0?3.8:2.4));});
-    });
-    c.txt(800,1217,"Number of context bags","label","middle");
-    files["figure_1_learning_curves.svg"]=c.done();
-  }
-  // 2: distance to known structure and homogeneity sensitivity.
-  {
-    const c=canvas(1250,590,"Figure 2 | Acquisition of statistical overhypotheses","Oracle knows the true bag-type mixture; lower Jensen–Shannon divergence (JSD) indicates closer predictions.");
-    c.txt(32,98,"A   Divergence from oracle","panel");c.txt(660,98,"B   Homogeneous − mixed P(A), six bags","panel");
-    const a=axes(c,70,135,505,330,0,1,[0,.25,.5,.75,1],ns);
-    names.forEach((_,i)=>series(c,a,ns.map(n=>[n,find("oracle_jsd",i,"all","all",n)]),colors[i],i!==0,i===1?"5 4":i===2?"2 3":"",i===0?4.8:3));
-    c.txt(70,119,"Mean across seven fixed conditions; human at 0 and 6 only","sub");
-    c.txt(320,502,"Context bags","label","middle");
-    bars(c,710,135,495,330,-30,80,[-20,0,20,40,60,80],short,grouped("homogeneity_contrast","homogeneous-minus-mixed",6));
-    c.txt(957,502,"Difference (percentage points)","label","middle");
-    c.legend(34,533,names.slice(0,3).map((n,i)=>[n,colors[i],i===1?"5 4":i===2?"2 3":""]),180);
-    c.legend(34,557,names.slice(3).map((n,i)=>[n,colors[i+3]]),180);
-    c.legend(790,533,[["Associated",sem[0]],["Neutral",sem[1]]],165);
-    files["figure_2_overhypothesis_acquisition.svg"]=c.done();
-  }
-  {
-    const c=canvas(920,510,"Figure 3 | Baseline object preferences","B − C after one test draw of A, before any context bags (percentage points).");
-    bars(c,75,105,790,330,-20,40,[-20,-10,0,10,20,30,40],short,grouped("baseline_preference","baseline",0));
-    c.legend(270,487,[["Associated",sem[0]],["Neutral",sem[1]]],170);
-    files["figure_3_baseline_preferences.svg"]=c.done();
-  }
-  {
-    const c=canvas(1280,925,"Figure 4 | Semantic associations and statistical evidence","Positive B − C favors toothpaste in associated trials and blue over green in neutral trials.");
-    const col=["#0072B2","#D55E00"];
-    c.txt(30,92,"A   Aligned vs conflicting co-occurrence: B − C (percentage points)","panel");
-    c.legend(858,90,[["Aligned AB",col[0]],["Conflicting AC",col[1]]],160);
-    names.forEach((n,i)=>{const x=72+i%3*410,y=132+Math.floor(i/3)*220;c.txt(x+158,y-14,n,"panel","middle");const a=axes(c,x,y,315,157,-100,100,[-100,-50,0,50,100],[0,3,6]);["AB","AC"].forEach((t,j)=>series(c,a,ns.map(n=>[n,find("preference",i,"associated",t,n,100)]),col[j],i!==0,"",i===0?4:3));});
-    c.txt(635,549,"Context bags","label","middle");
-    c.txt(30,588,"B   AB − AC preference contrast, six bags","panel");
-    c.txt(650,588,"C   AB change from baseline: matched evidence","panel");
-    bars(c,73,625,520,235,-50,60,[-50,-25,0,25,50],short,[{color:"#397f98",values:names.map((_,i)=>must("AB_AC_contrast",i,"associated","AB-minus-AC",6,100))}]);
-    const sets=grouped("AB_preference_change","AB",6);
-    const all=sets.flatMap(s=>s.values),lo=Math.min(-30,Math.floor(Math.min(...all.map(e=>e.lo??e.v))/10)*10-10),hi=Math.max(40,Math.ceil(Math.max(...all.map(e=>e.hi??e.v))/10)*10+10);
-    const ticks=[];for(let t=Math.ceil(lo/20)*20;t<=hi;t+=20)ticks.push(t);
-    bars(c,704,625,530,235,lo,hi,ticks,short,sets);
-    c.txt(330,904,"Percentage points","label","middle");c.legend(790,904,[["Associated",sem[0]],["Neutral",sem[1]]],165);
-    files["figure_4_semantic_statistical_conflict.svg"]=c.done();
-  }
-  {
-    const c=canvas(1280,715,"Figure 5 | Correspondence with human judgments","Matched trials only; confidence intervals reflect resampling human participants, not model or stimulus uncertainty.");
-    c.txt(30,97,"A   Overall JSD from human mean","panel");c.txt(660,97,"C   MAE in changes from baseline","panel");
-    const v=names.slice(1).map((_,j)=>must("human_jsd",j+1,"all","all",12)),d=names.slice(1).map((_,j)=>must("change_mae",j+1,"all","all",10,100));
-    bars(c,75,130,530,225,0,.3,[0,.1,.2,.3],short.slice(1),[{color:"#397f98",values:v}],x=>x.toFixed(3));
-    bars(c,705,130,530,225,0,35,[0,10,20,30],short.slice(1),[{color:"#397f98",values:d}]);
-    c.txt(340,395,"JSD (bits; lower is closer)","label","middle");c.txt(970,395,"Mean absolute error (percentage points; lower is closer)","label","middle");
-    c.txt(30,440,"B   JSD by condition (mean over matched evidence levels)","panel");
-    const g=[["associated","baseline"],["neutral","baseline"],...conditions],table=names.slice(1).map((_,j)=>g.map(([s,t])=>must("human_jsd_condition",j+1,s,t,t==="AB"||t==="AC"?2:1).v)),max=Math.max(.25,Math.ceil(Math.max(...table.flat())*10)/10);
-    const x=166,y=490,cw=119,ch=32;
-    g.forEach(([s,t],j)=>{c.txt(x+(j+.5)*cw,y-24,s==="associated"?"Assoc.":"Neutral","tick","middle");c.txt(x+(j+.5)*cw,y-9,t==="homogeneous"?"homog.":t,"tick","middle");});
-    table.forEach((a,i)=>{c.txt(x-12,y+i*ch+21,names[i+1],"label","end");a.forEach((v,j)=>{const z=Math.min(1,v/max),col=`rgb(${Math.round(239-131*z)},${Math.round(246-91*z)},${Math.round(249-65*z)})`;c.rect(x+j*cw,y+i*ch,cw-2,ch-2,col);c.txt(x+(j+.5)*cw,y+i*ch+21,v.toFixed(3),"label","middle");});});
-    c.txt(165,680,`Light = closer; dark = farther. Scale: 0–${max.toFixed(2)} bits. Panel A weights all 12 trials equally.`,"sub");
-    files["figure_5_human_model_correspondence.svg"]=c.done();
-  }
-  return files;
+  c.txt(10,68,"Learner","axis");c.txt(200,461,"0 context bags; probability of repeating the observed object is not displayed. Human bars: mean ± 95% CI.","note");
+  files["figure_3_baseline_preferences.svg"]=c.done();
+ }
+ // Figure 4: preference at every tested evidence level, not difference from baseline.
+ {
+  const c=canvas(1160,470,"Preference for toothpaste over eraser under aligned and conflicting statistical evidence");
+  c.txt(115,26,"A  Aligned: toothbrush + toothpaste","panel");c.txt(670,26,"B  Conflicting: toothbrush + eraser","panel");
+  for(const [j,p] of ["AB","AC"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:"Toothpaste − eraser probability (pp)",series:(i,n)=>find("preference",i,"associated",p,n,100)});
+  all.forEach(i=>c.key(115+(i%3)*315,390+Math.floor(i/3)*23,i));
+  c.txt(115,451,"Positive = favors toothpaste; negative = favors eraser; 0 = equal probability. Human points at 0, 3, and 6 bags.","note");
+  files["figure_4_semantic_statistical_conflict.svg"]=c.done();
+ }
+ // Figure 5: compare learning from the exact same observed counts across object sets.
+ {
+  const c=canvas(865,475,"Change in preference for the statistically associated object from 0 to 6 context bags");
+  const sets=["associated","neutral"].map((s,k)=>({color:sem[k],values:all.map(i=>get("AB_preference_change",i,s,"AB",6,100))}));
+  const vals=sets.flatMap(s=>s.values),min=Math.min(-20,Math.floor(Math.min(...vals.map(e=>e.lo??e.v))/10)*10-10),max=Math.max(30,Math.ceil(Math.max(...vals.map(e=>e.hi??e.v))/10)*10+10);
+  const ticks=[];for(let t=Math.ceil(min/10)*10;t<=max;t+=10)ticks.push(t);
+  c.swatch(218,29,"Associated objects",sem[0]);c.swatch(420,29,"Neutral objects",sem[1]);
+  c.txt(10,50,"Learner","axis");
+  horizontal(c,{x:200,y:60,w:615,h:310,min,max,ticks,learners:all,sets,axis:"Change in paired-object preference (percentage points)",numbers:true});
+  c.txt(200,435,"Preference = toothpaste − eraser (associated) or blue − green marble (neutral) probability.","note");
+  c.txt(200,454,"Change = preference at 6 bags minus preference at 0 bags. Numerical evidence is identical.","note");
+  files["figure_5_matched_semantic_learning.svg"]=c.done();
+ }
+ // Figure 6: one simple human alignment plot.
+ {
+  const c=canvas(865,370,"Mean divergence from human predictions across 12 matched trials");
+  const learners=all.slice(1),values=learners.map(i=>get("human_jsd",i,"all","all",12));
+  c.txt(10,26,"Model","axis");
+  horizontal(c,{x:200,y:35,w:600,h:235,min:0,max:.25,ticks:[0,.05,.10,.15,.20,.25],learners,sets:[{values}],axis:"Mean divergence from human predictions (JSD, bits)",fmt:v=>v.toFixed(3),numbers:true});
+  c.txt(200,337,"12 matched trials, equally weighted. Lower values = closer to mean human predictions.","note");
+  c.txt(200,354,"95% confidence intervals reflect participant sampling, not model variability.","note");
+  files["figure_6_human_model_correspondence.svg"]=c.done();
+ }
+ return files;
 }
 const root=path.join(__dirname,"figures");
-const files=plot(fs.readFileSync(path.join(root,"analysis_metrics.csv"),"utf8"));
-for(const [name,svg] of Object.entries(files))fs.writeFileSync(path.join(root,name),svg);
-console.log("Wrote",Object.keys(files));
+const outputs=plot(fs.readFileSync(path.join(root,"analysis_metrics.csv"),"utf8"));
+for(const [name,svg] of Object.entries(outputs))fs.writeFileSync(path.join(root,name),svg);
+console.log("Wrote",Object.keys(outputs));
