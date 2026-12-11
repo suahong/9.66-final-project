@@ -27,7 +27,7 @@ From your login shell:
 
 Use a cluster-supported CUDA-compatible PyTorch installation if the default wheel is incompatible. Install packages and download weights on a permitted internet-connected node. If you have a suitable shared scratch directory, set HF_HOME to a writable directory there before downloading or submitting jobs. Allow at least 30 GB of free cache space for all three models (plus environment space).
 
-The batch script activates the named project966 environment automatically. If it already exists, skip environment creation and package installation. For the public models, disable implicit authentication to avoid the expired shared token:
+The batch script directly uses $HOME/.conda/envs/project966/bin/python, bypassing a cluster module/activation issue that previously selected base Python 3.14. Set PROJECT966_PYTHON to the absolute path of your working Python if your environment lives elsewhere. It checks Python 3.11 and imports torch/transformers before launching inference. If it already exists, skip environment creation and package installation. For the public models, disable implicit authentication to avoid the expired shared token:
 
     unset HF_TOKEN HUGGING_FACE_HUB_TOKEN
     export HF_HUB_DISABLE_IMPLICIT_TOKEN=1
@@ -88,4 +88,4 @@ Optional: use --permutations to evaluate all six answer mappings (264 forward pa
 
 The default MVP uses one fixed stimulus sequence and answer mapping. Early evidence levels can have imbalanced object frequencies. The human survey presents paired follow-ups sequentially, whereas the LLM receives standalone prompts with all currently available evidence; this is a matched-stimulus comparison, not an identical interaction protocol. Token probabilities conditional on three response letters are not the same elicitation measure as human-reported percentages. Validate token IDs and candidate mass before interpreting results.
 
-The small model completed the two-trial interactive smoke test on an H100 on Engaging. The updated batch wrapper and medium/large models have not yet been tested on the cluster.
+The small model completed the two-trial interactive smoke test on an H100 on Engaging. The first batch run failed because base Python 3.14 was selected instead of project966. The wrapper now uses the absolute environment interpreter; this revision and the medium/large models still require cluster testing.
