@@ -63,8 +63,8 @@ function plot(csv){
  }
  // Figure 2: same 7 conditions for all points. Human observations only at 0 and 6.
  {
-  const c=canvas(860,470,"Mean divergence from true predictive distributions");
-  trajectory(c,{x:100,y:30,w:705,h:300,min:0,max:.3,ticks:[0,.05,.1,.15,.2,.25,.3],axis:"Divergence from true predictions (JSD, bits)",series:(i,n)=>find("oracle_jsd",i,"all","all",n)});
+  const c=canvas(860,470,"Mean divergence from ground-truth distributions");
+  trajectory(c,{x:100,y:30,w:705,h:300,min:0,max:.3,ticks:[0,.05,.1,.15,.2,.25,.3],axis:"Divergence from ground-truth distribution (JSD)",series:(i,n)=>find("oracle_jsd",i,"all","all",n)});
   all.forEach(i=>c.key(100+(i%3)*250,395+Math.floor(i/3)*23,i));
   c.txt(100,455,"Mean across 7 conditions. Human points at 0 and 6 bags only; lower values indicate closer predictions.","note");
   files["figure_2_divergence_from_true_predictions.svg"]=c.done();
