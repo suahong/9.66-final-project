@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=bag-llm
-#SBATCH --partition=ou_bcs_low
+#SBATCH --partition=ou_bcs_normal
 #SBATCH --gres=gpu:1
 #SBATCH --time=01:00:00
 #SBATCH --mem=32G
