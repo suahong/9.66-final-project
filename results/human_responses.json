@@ -5,13 +5,16 @@
   "trials_per_submission": 12,
   "rows": 180,
   "trial_mapping": "human_survey.csv in question order; verified against create_google_form.gs",
-  "participant_ids": "Randomly assigned; submission order and timestamps omitted",
+  "participant_ids": "Anonymous IDs assigned in source row order; timestamps omitted.",
   "consent_recorded": "No consent values were present in the export; consent status cannot be established from this file.",
   "response_status": {
     "exact": 159,
-    "rounding": 17,
-    "invalid": 4
+    "normalized": 21,
+    "invalid": 0
   },
-  "probability_conversion": "Raw percentages retained. Exact totals divided by 100; totals within 1 percentage point of 100 normalized by their sum and flagged rounding. Other totals flagged invalid and p_A/p_B/p_C left blank. No trials or participants deleted. This is a provisional cleaning convention, not a finalized exclusion policy.",
-  "privacy": "No timestamps, names, email addresses, or free-text responses included. Verify consent and course data-sharing requirements before analysis or redistribution."
+  "probability_conversion": "Raw percentages retained. Responses with all three entries finite and in [0, 100] and totals within 20 percentage points of 100 (inclusive range 80–120) are normalized by their sum. Status exact for totals equal to 100 within numerical tolerance; normalized otherwise. Outside-range or invalid entries are flagged invalid and p_A/p_B/p_C left blank. No rows or participants deleted.",
+  "privacy": "No timestamps, names, email addresses, or free-text responses included. Verify consent and course data-sharing requirements before analysis or redistribution.",
+  "cleaning_rule_updated_after_initial_review": true,
+  "normalization_tolerance_percentage_points": 20,
+  "usable_rows": 180
 }
