@@ -11,7 +11,7 @@ Red marble: ___%
 Blue marble: ___%
 Green marble: ___%
 Please give probabilities that sum to 100%."
-invented_baseline_0,42,invented,baseline,0,15,Sug,Wim,Zan,Sug,1,,,,,,,,,,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+invented_baseline_0,42,invented,baseline,0,15,Sug,Wim,Zan,Sug,0,,,,,,,,,,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
 One object drawn from a new bag in the same collection is a sug. The object is returned to the bag. What is the probability of drawing each object next from this new bag?
 Sug: ___%
 Wim: ___%
@@ -217,7 +217,7 @@ Red marble: ___%
 Blue marble: ___%
 Green marble: ___%
 Please give probabilities that sum to 100%."
-invented_AB_3,42,invented,AB,3,15,Sug,Wim,Zan,Sug,1,1,3,11,8,7,0,11,3,1,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+invented_AB_3,42,invented,AB,3,15,Sug,Wim,Zan,Sug,0,1,3,11,8,7,0,11,3,1,,,,,,,,,,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
 You randomly draw 15 times from each of 3 bags. The observed counts are:
 Bag | Sug | Wim | Zan
 1 | 1 | 3 | 11
@@ -228,7 +228,7 @@ Sug: ___%
 Wim: ___%
 Zan: ___%
 Please give probabilities that sum to 100%."
-invented_AB_6,42,invented,AB,6,15,Sug,Wim,Zan,Sug,1,1,3,11,8,7,0,11,3,1,0,1,14,6,6,3,7,6,2,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+invented_AB_6,42,invented,AB,6,15,Sug,Wim,Zan,Sug,0,1,3,11,8,7,0,11,3,1,0,1,14,6,6,3,7,6,2,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
 You randomly draw 15 times from each of 6 bags. The observed counts are:
 Bag | Sug | Wim | Zan
 1 | 1 | 3 | 11
@@ -278,7 +278,7 @@ Sug: ___%
 Wim: ___%
 Zan: ___%
 Please give probabilities that sum to 100%."
-invented_mixed_6,42,invented,mixed,6,15,Sug,Wim,Zan,Sug,1,5,3,7,7,4,4,6,4,5,7,5,3,3,6,6,2,5,8,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+invented_mixed_6,42,invented,mixed,6,15,Sug,Wim,Zan,Sug,0,5,3,7,7,4,4,6,4,5,7,5,3,3,6,6,2,5,8,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
 You randomly draw 15 times from each of 6 bags. The observed counts are:
 Bag | Sug | Wim | Zan
 1 | 5 | 3 | 7
@@ -303,7 +303,7 @@ Sug: ___%
 Wim: ___%
 Zan: ___%
 Please give probabilities that sum to 100%."
-invented_homogeneous_6,42,invented,homogeneous,6,15,Sug,Wim,Zan,Sug,1,15,0,0,0,0,15,0,15,0,15,0,0,0,15,0,0,0,15,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
+invented_homogeneous_6,42,invented,homogeneous,6,15,Sug,Wim,Zan,Sug,0,15,0,0,0,0,15,0,15,0,15,0,0,0,15,0,0,0,15,"A collection of bags contains three possible object types: Sug, Wim, and Zan. Each bag contains an unknown number of objects. Objects are returned to the same bag after every draw.
 You randomly draw 15 times from each of 6 bags. The observed counts are:
 Bag | Sug | Wim | Zan
 1 | 15 | 0 | 0
