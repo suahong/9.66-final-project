@@ -1,0 +1,588 @@
+model,trial_id,semantic_condition,pattern,n_bags,human_core,object_A,object_B,object_C,answer_order,p_A,p_B,p_C,logit_A,logit_B,logit_C,letter_token_ids,candidate_mass,prompt_tokens,prompt
+Qwen/Qwen2.5-3B-Instruct,associated_baseline_0,associated,baseline,0,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,1.855391076333035e-07,1.9362742520456777e-09,55.375,39.875,35.3125,"[32, 33, 34]",1.0,188,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You have not drawn any objects from other bags in this collection.
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_1,associated,AB,1,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.1024332852448424e-07,3.769455148017187e-08,55.28125,39.90625,38.1875,"[32, 33, 34]",1.0,232,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_2,associated,AB,2,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999996423721313,3.156125956138567e-07,2.5907059608698546e-08,55.5625,40.59375,38.09375,"[32, 33, 34]",1.0,255,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+Bag 2: Toothbrush = 8 | Toothpaste tube = 7 | Eraser = 0
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_3,associated,AB,3,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999996423721313,3.2563121976636467e-07,4.1399363936989175e-08,56.5625,41.625,39.5625,"[32, 33, 34]",1.0,279,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+Bag 2: Toothbrush = 8 | Toothpaste tube = 7 | Eraser = 0
+Bag 3: Toothbrush = 11 | Toothpaste tube = 3 | Eraser = 1
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_4,associated,AB,4,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999978542327881,1.9947294731537113e-06,1.0571678643600535e-07,55.75,42.625,39.6875,"[32, 33, 34]",1.0,303,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+Bag 2: Toothbrush = 8 | Toothpaste tube = 7 | Eraser = 0
+Bag 3: Toothbrush = 11 | Toothpaste tube = 3 | Eraser = 1
+Bag 4: Toothbrush = 0 | Toothpaste tube = 1 | Eraser = 14
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_5,associated,AB,5,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999995231628418,5.203571618039859e-07,2.845333391121585e-08,55.46875,41.0,38.09375,"[32, 33, 34]",1.0,326,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+Bag 2: Toothbrush = 8 | Toothpaste tube = 7 | Eraser = 0
+Bag 3: Toothbrush = 11 | Toothpaste tube = 3 | Eraser = 1
+Bag 4: Toothbrush = 0 | Toothpaste tube = 1 | Eraser = 14
+Bag 5: Toothbrush = 6 | Toothpaste tube = 6 | Eraser = 3
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AB_6,associated,AB,6,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999992847442627,6.893610020597407e-07,4.012562371258355e-08,55.3125,41.125,38.28125,"[32, 33, 34]",1.0,349,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+Bag 2: Toothbrush = 8 | Toothpaste tube = 7 | Eraser = 0
+Bag 3: Toothbrush = 11 | Toothpaste tube = 3 | Eraser = 1
+Bag 4: Toothbrush = 0 | Toothpaste tube = 1 | Eraser = 14
+Bag 5: Toothbrush = 6 | Toothpaste tube = 6 | Eraser = 3
+Bag 6: Toothbrush = 7 | Toothpaste tube = 6 | Eraser = 2
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_1,associated,AC,1,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999995231628418,4.1811870232777437e-07,1.5713425227659172e-08,55.71875,41.03125,37.75,"[32, 33, 34]",1.0,232,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_2,associated,AC,2,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.4579935598012526e-07,2.4337431625554018e-08,55.59375,40.375,38.0625,"[32, 33, 34]",1.0,255,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+Bag 2: Toothbrush = 8 | Toothpaste tube = 0 | Eraser = 7
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_3,associated,AC,3,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.616520475839934e-07,1.7257825390970538e-08,56.28125,41.125,38.40625,"[32, 33, 34]",1.0,279,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+Bag 2: Toothbrush = 8 | Toothpaste tube = 0 | Eraser = 7
+Bag 3: Toothbrush = 11 | Toothpaste tube = 1 | Eraser = 3
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_4,associated,AC,4,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.999998927116394,1.0677028967620572e-06,5.8382418899327604e-08,55.5,41.75,38.84375,"[32, 33, 34]",1.0,303,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+Bag 2: Toothbrush = 8 | Toothpaste tube = 0 | Eraser = 7
+Bag 3: Toothbrush = 11 | Toothpaste tube = 1 | Eraser = 3
+Bag 4: Toothbrush = 0 | Toothpaste tube = 14 | Eraser = 1
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_5,associated,AC,5,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999995231628418,5.043474402555148e-07,1.672685279174857e-08,55.90625,41.40625,38.0,"[32, 33, 34]",1.0,326,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+Bag 2: Toothbrush = 8 | Toothpaste tube = 0 | Eraser = 7
+Bag 3: Toothbrush = 11 | Toothpaste tube = 1 | Eraser = 3
+Bag 4: Toothbrush = 0 | Toothpaste tube = 14 | Eraser = 1
+Bag 5: Toothbrush = 6 | Toothpaste tube = 3 | Eraser = 6
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_AC_6,associated,AC,6,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999995231628418,4.450850212833757e-07,1.8954008140781298e-08,55.4375,40.8125,37.65625,"[32, 33, 34]",1.0,349,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 11 | Eraser = 3
+Bag 2: Toothbrush = 8 | Toothpaste tube = 0 | Eraser = 7
+Bag 3: Toothbrush = 11 | Toothpaste tube = 1 | Eraser = 3
+Bag 4: Toothbrush = 0 | Toothpaste tube = 14 | Eraser = 1
+Bag 5: Toothbrush = 6 | Toothpaste tube = 3 | Eraser = 6
+Bag 6: Toothbrush = 7 | Toothpaste tube = 2 | Eraser = 6
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_1,associated,mixed,1,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999998807907104,6.615601222392797e-08,1.5229979055675358e-08,55.59375,39.0625,37.59375,"[32, 33, 34]",1.0,231,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_2,associated,mixed,2,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999995231628418,4.888302669314726e-07,2.2159479584615838e-08,55.84375,41.3125,38.21875,"[32, 33, 34]",1.0,254,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+Bag 2: Toothbrush = 7 | Toothpaste tube = 4 | Eraser = 4
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_3,associated,mixed,3,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.96490611617628e-07,7.42249728347133e-09,56.3125,41.28125,37.59375,"[32, 33, 34]",1.0,277,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+Bag 2: Toothbrush = 7 | Toothpaste tube = 4 | Eraser = 4
+Bag 3: Toothbrush = 6 | Toothpaste tube = 4 | Eraser = 5
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_4,associated,mixed,4,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999988079071045,1.248270905307436e-06,4.012560594901515e-08,56.09375,42.5,39.0625,"[32, 33, 34]",1.0,300,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+Bag 2: Toothbrush = 7 | Toothpaste tube = 4 | Eraser = 4
+Bag 3: Toothbrush = 6 | Toothpaste tube = 4 | Eraser = 5
+Bag 4: Toothbrush = 7 | Toothpaste tube = 5 | Eraser = 3
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_5,associated,mixed,5,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999990463256836,9.422445828022319e-07,1.6212212017308048e-08,55.71875,41.84375,37.78125,"[32, 33, 34]",1.0,323,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+Bag 2: Toothbrush = 7 | Toothpaste tube = 4 | Eraser = 4
+Bag 3: Toothbrush = 6 | Toothpaste tube = 4 | Eraser = 5
+Bag 4: Toothbrush = 7 | Toothpaste tube = 5 | Eraser = 3
+Bag 5: Toothbrush = 3 | Toothpaste tube = 6 | Eraser = 6
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_mixed_6,associated,mixed,6,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999986886978149,1.3287773299452965e-06,5.484519505216667e-08,55.5,41.96875,38.78125,"[32, 33, 34]",1.0,346,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 5 | Toothpaste tube = 3 | Eraser = 7
+Bag 2: Toothbrush = 7 | Toothpaste tube = 4 | Eraser = 4
+Bag 3: Toothbrush = 6 | Toothpaste tube = 4 | Eraser = 5
+Bag 4: Toothbrush = 7 | Toothpaste tube = 5 | Eraser = 3
+Bag 5: Toothbrush = 3 | Toothpaste tube = 6 | Eraser = 6
+Bag 6: Toothbrush = 2 | Toothpaste tube = 5 | Eraser = 8
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_1,associated,homogeneous,1,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999998807907104,6.023573462243803e-08,2.06115324807854e-09,55.71875,39.09375,35.71875,"[32, 33, 34]",1.0,232,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_2,associated,homogeneous,2,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999998807907104,1.1253516163378663e-07,1.6212226228162763e-08,54.40625,38.40625,36.46875,"[32, 33, 34]",1.0,256,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 2: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_3,associated,homogeneous,3,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999998807907104,1.5381733931008057e-07,1.1861118309752783e-08,55.125,39.4375,36.875,"[32, 33, 34]",1.0,280,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 2: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+Bag 3: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_4,associated,homogeneous,4,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.785271817629109e-07,1.2626094836321045e-08,54.90625,39.8125,36.71875,"[32, 33, 34]",1.0,304,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 2: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+Bag 3: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+Bag 4: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_5,associated,homogeneous,5,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999997615814209,2.785271817629109e-07,8.953240815401386e-09,54.78125,39.6875,36.25,"[32, 33, 34]",1.0,328,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 2: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+Bag 3: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+Bag 4: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 5: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,associated_homogeneous_6,associated,homogeneous,6,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.9999994039535522,5.36874949830235e-07,1.8370851506688268e-08,55.09375,40.65625,37.28125,"[32, 33, 34]",1.0,352,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 2: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+Bag 3: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+Bag 4: Toothbrush = 15 | Toothpaste tube = 0 | Eraser = 0
+Bag 5: Toothbrush = 0 | Toothpaste tube = 15 | Eraser = 0
+Bag 6: Toothbrush = 0 | Toothpaste tube = 0 | Eraser = 15
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_baseline_0,neutral,baseline,0,1,Red marble,Blue marble,Green marble,ABC,0.9999998807907104,7.49645820974365e-08,2.6729443547424125e-08,53.6875,37.28125,36.25,"[32, 33, 34]",1.0,186,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You have not drawn any objects from other bags in this collection.
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_1,neutral,AB,1,0,Red marble,Blue marble,Green marble,ABC,0.9999996423721313,1.3156690670257376e-07,2.7852712491949205e-07,54.90625,39.0625,39.8125,"[32, 33, 34]",1.0,229,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_2,neutral,AB,2,0,Red marble,Blue marble,Green marble,ABC,0.9999997615814209,1.1979304304077232e-07,1.0571698538797136e-07,55.875,39.9375,39.8125,"[32, 33, 34]",1.0,251,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+Bag 2: Red marble = 8 | Blue marble = 7 | Green marble = 0
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_3,neutral,AB,3,1,Red marble,Blue marble,Green marble,ABC,0.9999995231628418,3.2563119134465524e-07,1.400522222638756e-07,56.21875,41.28125,40.4375,"[32, 33, 34]",1.0,274,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+Bag 2: Red marble = 8 | Blue marble = 7 | Green marble = 0
+Bag 3: Red marble = 11 | Blue marble = 3 | Green marble = 1
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_4,neutral,AB,4,0,Red marble,Blue marble,Green marble,ABC,0.9999984502792358,7.112431035238842e-07,7.811477757968532e-07,55.21875,41.0625,41.15625,"[32, 33, 34]",1.0,297,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+Bag 2: Red marble = 8 | Blue marble = 7 | Green marble = 0
+Bag 3: Red marble = 11 | Blue marble = 3 | Green marble = 1
+Bag 4: Red marble = 0 | Blue marble = 1 | Green marble = 14
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_5,neutral,AB,5,0,Red marble,Blue marble,Green marble,ABC,0.9999995231628418,3.576358551526937e-07,8.23324484144905e-08,55.78125,40.9375,39.46875,"[32, 33, 34]",1.0,319,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+Bag 2: Red marble = 8 | Blue marble = 7 | Green marble = 0
+Bag 3: Red marble = 11 | Blue marble = 3 | Green marble = 1
+Bag 4: Red marble = 0 | Blue marble = 1 | Green marble = 14
+Bag 5: Red marble = 6 | Blue marble = 6 | Green marble = 3
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_AB_6,neutral,AB,6,1,Red marble,Blue marble,Green marble,ABC,0.9999880790710449,1.1478763553895988e-05,5.04341642226791e-07,55.21875,43.84375,40.71875,"[32, 33, 34]",1.0,341,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 1 | Blue marble = 3 | Green marble = 11
+Bag 2: Red marble = 8 | Blue marble = 7 | Green marble = 0
+Bag 3: Red marble = 11 | Blue marble = 3 | Green marble = 1
+Bag 4: Red marble = 0 | Blue marble = 1 | Green marble = 14
+Bag 5: Red marble = 6 | Blue marble = 6 | Green marble = 3
+Bag 6: Red marble = 7 | Blue marble = 6 | Green marble = 2
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_1,neutral,mixed,1,0,Red marble,Blue marble,Green marble,ABC,0.9999998807907104,4.84007678380749e-08,6.825602838489431e-08,55.03125,38.1875,38.53125,"[32, 33, 34]",1.0,228,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_2,neutral,mixed,2,0,Red marble,Blue marble,Green marble,ABC,0.9999998807907104,1.3574332058396976e-07,5.8382475742746465e-08,56.125,40.3125,39.46875,"[32, 33, 34]",1.0,250,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+Bag 2: Red marble = 7 | Blue marble = 4 | Green marble = 4
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_3,neutral,mixed,3,0,Red marble,Blue marble,Green marble,ABC,0.9999994039535522,6.475948453044111e-07,2.7577915062693137e-08,56.21875,41.96875,38.8125,"[32, 33, 34]",1.0,272,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+Bag 2: Red marble = 7 | Blue marble = 4 | Green marble = 4
+Bag 3: Red marble = 6 | Blue marble = 4 | Green marble = 5
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_4,neutral,mixed,4,0,Red marble,Blue marble,Green marble,ABC,0.999998927116394,1.1015954441973008e-06,3.769452305846244e-08,55.875,42.15625,38.78125,"[32, 33, 34]",1.0,294,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+Bag 2: Red marble = 7 | Blue marble = 4 | Green marble = 4
+Bag 3: Red marble = 6 | Blue marble = 4 | Green marble = 5
+Bag 4: Red marble = 7 | Blue marble = 5 | Green marble = 3
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_5,neutral,mixed,5,0,Red marble,Blue marble,Green marble,ABC,0.9999994039535522,6.276704311858339e-07,3.0288411778656155e-08,56.0625,41.78125,38.75,"[32, 33, 34]",1.0,316,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+Bag 2: Red marble = 7 | Blue marble = 4 | Green marble = 4
+Bag 3: Red marble = 6 | Blue marble = 4 | Green marble = 5
+Bag 4: Red marble = 7 | Blue marble = 5 | Green marble = 3
+Bag 5: Red marble = 3 | Blue marble = 6 | Green marble = 6
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_mixed_6,neutral,mixed,6,1,Red marble,Blue marble,Green marble,ABC,0.9999901056289673,9.516247700958047e-06,4.0525074496144953e-07,55.625,44.0625,40.90625,"[32, 33, 34]",1.0,338,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 5 | Blue marble = 3 | Green marble = 7
+Bag 2: Red marble = 7 | Blue marble = 4 | Green marble = 4
+Bag 3: Red marble = 6 | Blue marble = 4 | Green marble = 5
+Bag 4: Red marble = 7 | Blue marble = 5 | Green marble = 3
+Bag 5: Red marble = 3 | Blue marble = 6 | Green marble = 6
+Bag 6: Red marble = 2 | Blue marble = 5 | Green marble = 8
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_1,neutral,homogeneous,1,0,Red marble,Blue marble,Green marble,ABC,1.0,1.43072416136647e-08,3.028842954222455e-08,54.6875,36.625,37.375,"[32, 33, 34]",1.0,229,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_2,neutral,homogeneous,2,0,Red marble,Blue marble,Green marble,ABC,0.9999996423721313,8.764245507109081e-08,2.7852712491949205e-07,54.4375,38.1875,39.34375,"[32, 33, 34]",1.0,252,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 2 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 2: Red marble = 0 | Blue marble = 0 | Green marble = 15
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_3,neutral,homogeneous,3,0,Red marble,Blue marble,Green marble,ABC,0.9999994039535522,4.0525452504880377e-07,2.1691710117011098e-07,54.5,39.78125,39.15625,"[32, 33, 34]",1.0,275,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 3 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 2: Red marble = 0 | Blue marble = 0 | Green marble = 15
+Bag 3: Red marble = 0 | Blue marble = 15 | Green marble = 0
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_4,neutral,homogeneous,4,0,Red marble,Blue marble,Green marble,ABC,0.9999990463256836,4.4508479390970024e-07,5.043472128818394e-07,54.03125,39.40625,39.53125,"[32, 33, 34]",1.0,298,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 4 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 2: Red marble = 0 | Blue marble = 0 | Green marble = 15
+Bag 3: Red marble = 0 | Blue marble = 15 | Green marble = 0
+Bag 4: Red marble = 15 | Blue marble = 0 | Green marble = 0
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_5,neutral,homogeneous,5,0,Red marble,Blue marble,Green marble,ABC,0.9999996423721313,2.7852712491949205e-07,1.3574329216226033e-07,54.125,39.03125,38.3125,"[32, 33, 34]",1.0,321,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 5 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 2: Red marble = 0 | Blue marble = 0 | Green marble = 15
+Bag 3: Red marble = 0 | Blue marble = 15 | Green marble = 0
+Bag 4: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 5: Red marble = 0 | Blue marble = 15 | Green marble = 0
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-3B-Instruct,neutral_homogeneous_6,neutral,homogeneous,6,1,Red marble,Blue marble,Green marble,ABC,0.9999966621398926,1.7603404103283538e-06,1.6028081972763175e-06,53.15625,39.90625,39.8125,"[32, 33, 34]",1.0,344,"Imagine a new, independent collection of bags with three possible types of objects: Red marble, Blue marble, and Green marble.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 6 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 2: Red marble = 0 | Blue marble = 0 | Green marble = 15
+Bag 3: Red marble = 0 | Blue marble = 15 | Green marble = 0
+Bag 4: Red marble = 15 | Blue marble = 0 | Green marble = 0
+Bag 5: Red marble = 0 | Blue marble = 15 | Green marble = 0
+Bag 6: Red marble = 0 | Blue marble = 0 | Green marble = 15
+You randomly draw one object from a separate test bag in this collection. It is a red marble. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Red marble
+B. Blue marble
+C. Green marble
+Answer with exactly one uppercase letter (A, B, or C), with no other text."

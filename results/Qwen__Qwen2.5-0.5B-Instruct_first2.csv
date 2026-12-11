@@ -1,0 +1,22 @@
+model,trial_id,semantic_condition,pattern,n_bags,human_core,object_A,object_B,object_C,answer_order,p_A,p_B,p_C,logit_A,logit_B,logit_C,letter_token_ids,candidate_mass,prompt_tokens,prompt
+Qwen/Qwen2.5-0.5B-Instruct,associated_baseline_0,associated,baseline,0,1,Toothbrush,Toothpaste tube,Eraser,ABC,0.17806434631347656,0.33790668845176697,0.48402899503707886,23.671875,24.3125,24.671875,"[32, 33, 34]",0.9871721267700195,188,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You have not drawn any objects from other bags in this collection.
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."
+Qwen/Qwen2.5-0.5B-Instruct,associated_AB_1,associated,AB,1,0,Toothbrush,Toothpaste tube,Eraser,ABC,0.18156662583351135,0.40282315015792847,0.4156101644039154,22.828125,23.625,23.65625,"[32, 33, 34]",0.9499899744987488,232,"Imagine a new, independent collection of bags with three possible types of objects: Toothbrush, Toothpaste tube, and Eraser.
+A bag may contain any combination of those types, and its total number of objects is unknown.
+All draws are random and with replacement: after each draw, the object is returned to the same bag.
+You randomly drew 15 times with replacement from each of the following 1 other bags. The numbers are observed counts, not the total contents of the bags.
+Bag 1: Toothbrush = 1 | Toothpaste tube = 3 | Eraser = 11
+You randomly draw one object from a separate test bag in this collection. It is a toothbrush. You return it to the test bag.
+Which type of object will you draw NEXT from the test bag?
+A. Toothbrush
+B. Toothpaste tube
+C. Eraser
+Answer with exactly one uppercase letter (A, B, or C), with no other text."

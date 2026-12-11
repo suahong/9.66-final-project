@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "requested_revision": "main",
+  "resolved_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dtype": "float16",
+  "torch_version": "2.15.0+cu132",
+  "transformers_version": "4.57.1",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "context_bags_sha256": "4ecbb320ba21ed6dcfc5f23c046f833d64c539c8583740fa60657ebc0feb0c5c",
+  "human_survey_sha256": "dab3d7ee88769d802968acc91927be82c1826d5e9f46330477dab079b0641abf",
+  "evaluator_sha256": "1571641e3c308062d260a58b92a9c573eb9fd54da1ca676159598bcc917d1aa6",
+  "permutations": false,
+  "system_prompt": "Follow the user's instructions and answer with exactly one uppercase letter: A, B, or C.",
+  "probability_definition": "P(exact uppercase answer-letter token | one of A,B,C, prompt)",
+  "expected_rows": 44
+}
