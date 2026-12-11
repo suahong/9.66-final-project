@@ -17,13 +17,22 @@ From your login shell:
 
     git clone https://github.com/suahong/9.66-final-project.git
     cd 9.66-final-project
-    python3 -m venv .venv
-    source .venv/bin/activate
+    module load miniforge/26.7.2-0
+    conda create -n project966 python=3.11 -y
+    source "$(conda info --base)/etc/profile.d/conda.sh"
+    conda activate project966
     python -m pip install --upgrade pip
     python -m pip install torch
     python -m pip install -r requirements-llm.txt
 
 Use a cluster-supported CUDA-compatible PyTorch installation if the default wheel is incompatible. Install packages and download weights on a permitted internet-connected node. If you have a suitable shared scratch directory, set HF_HOME to a writable directory there before downloading or submitting jobs. Allow at least 30 GB of free cache space for all three models (plus environment space).
+
+The batch script activates the named project966 environment automatically. If it already exists, skip environment creation and package installation. For the public models, disable implicit authentication to avoid the expired shared token:
+
+    unset HF_TOKEN HUGGING_FACE_HUB_TOKEN
+    export HF_HUB_DISABLE_IMPLICIT_TOKEN=1
+    export HF_HOME="${HF_HOME:-$HOME/orcd/scratch/huggingface}"
+    mkdir -p "$HF_HOME"
 
 ## Validate the experiment without a GPU
 
@@ -60,7 +69,7 @@ For already cached models:
 
     sbatch run_llm.slurm --local-files-only
 
-The array runs at most one model concurrently. The default job requests one GPU, 32 GB host RAM, four CPUs, and one hour per model. These are starting requests, not verified partition limits. The 7B model needs about 15 GB of GPU memory for 16-bit weights alone; aim for a 24 GB or larger GPU. Host RAM (--mem) is not VRAM. Adjust the partition, time, memory, or GPU type according to actual cluster policies.
+The array runs at most one model concurrently. The default partition is ou_bcs_low (preemptable); if available, use sbatch -p ou_bcs_normal run_llm.slurm for non-preemptable production runs. The default job requests one GPU, 32 GB host RAM, four CPUs, and one hour per model. These are starting requests, not verified partition limits. The 7B model needs about 15 GB of GPU memory for 16-bit weights alone; aim for a 24 GB or larger GPU. Host RAM (--mem) is not VRAM. Adjust the partition, time, memory, or GPU type according to actual cluster policies.
 
 ## Results
 
@@ -79,4 +88,4 @@ Optional: use --permutations to evaluate all six answer mappings (264 forward pa
 
 The default MVP uses one fixed stimulus sequence and answer mapping. Early evidence levels can have imbalanced object frequencies. The human survey presents paired follow-ups sequentially, whereas the LLM receives standalone prompts with all currently available evidence; this is a matched-stimulus comparison, not an identical interaction protocol. Token probabilities conditional on three response letters are not the same elicitation measure as human-reported percentages. Validate token IDs and candidate mass before interpreting results.
 
-The code has not been executed on the MIT cluster; begin with the dry run and smoke test.
+The small model completed the two-trial interactive smoke test on an H100 on Engaging. The updated batch wrapper and medium/large models have not yet been tested on the cluster.
