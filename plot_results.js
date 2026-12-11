@@ -36,13 +36,14 @@ function plot(csv){
   });
   c.txt(x+w/2,y+h+45,axis,"axis","middle");
  }
- function trajectory(c,{x,y,w,h,min,max,ticks,axis,series,showY=true}){
+ function trajectory(c,{x,y,w,h,min,max,ticks,axis,series,showY=true,groundTruth=null}){
   const X=n=>x+w*n/6,Y=v=>y+h-(v-min)/(max-min)*h;
   ticks.forEach(t=>{c.line(x,Y(t),x+w,Y(t),t===0?"#8996a4":"#e3e8ee",t===0?1.4:1,t===0&&min<0?"5 4":"");c.txt(x-9,Y(t)+4,t,"tick","end");});
   c.line(x,y,x,y+h,"#8996a4");c.line(x,y+h,x+w,y+h,"#8996a4");
   ns.forEach(n=>{c.line(X(n),y+h,X(n),y+h+5,"#8996a4");c.txt(X(n),y+h+20,n,"tick","middle");});
   c.txt(x+w/2,y+h+45,"Number of context bags","axis","middle");
   if(showY)c.txt(x-60,y+h/2,axis,"axis","middle",`transform="rotate(-90 ${x-60} ${y+h/2})"`);
+  if(groundTruth!==null)c.line(x,Y(groundTruth),x+w,Y(groundTruth),"#4b5563",1.8,"9 5");
   for(const i of [1,2,3,4,5,0]){
    const pts=ns.map(n=>[n,series(i,n)]).filter(a=>a[1]);
    if(i!==0)c.path(pts.map(([n,e])=>[X(n),Y(e.v)]),colors[i],dashes[i]);
@@ -82,20 +83,22 @@ function plot(csv){
  }
  // Figure 4: preference at every tested evidence level, not difference from baseline.
  {
-  const c=canvas(1160,470,"Preference for toothpaste over eraser under aligned and conflicting statistical evidence");
-  c.txt(115,26,"A  Aligned: toothbrush + toothpaste","panel");c.txt(670,26,"B  Conflicting: toothbrush + eraser","panel");
-  for(const [j,p] of ["AB","AC"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:"Toothpaste − eraser probability (pp)",series:(i,n)=>find("preference",i,"associated",p,n,100)});
+  const c=canvas(1160,492,"Preference for toothpaste over eraser under aligned and conflicting statistical evidence");
+  c.txt(115,26,"A  AB co-occurrence overhypothesis (aligned)","panel");c.txt(670,26,"B  AC co-occurrence overhypothesis (conflicting)","panel");
+  for(const [j,p] of ["AB","AC"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:"Toothpaste − eraser probability (pp)",series:(i,n)=>find("preference",i,"associated",p,n,100),groundTruth:p==="AB"?24.5:-24.5});
   all.forEach(i=>c.key(115+(i%3)*315,390+Math.floor(i/3)*23,i));
-  c.txt(115,451,"Positive = favors toothpaste; negative = favors eraser; 0 = equal probability. Human points at 0, 3, and 6 bags.","note");
+  c.line(115,436,140,436,"#4b5563",1.8,"9 5");c.txt(147,440,"Ground-truth preference (+24.5 pp for AB; −24.5 pp for AC)","legend");
+  c.txt(115,473,"Positive = favors toothpaste; negative = favors eraser; 0 = equal probability. Human points at 0, 3, and 6 bags.","note");
   files["figure_4_semantic_statistical_conflict.svg"]=c.done();
  }
  // Figure 5: same statistical evidence, different object identities.
  {
-  const c=canvas(1160,470,"Preference trajectories under identical numerical evidence with different object sets");
-  c.txt(115,26,"A  Associated: toothbrush + toothpaste","panel");c.txt(670,26,"B  Neutral: red + blue marble","panel");
-  for(const [j,s] of ["associated","neutral"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:j===0?"Toothpaste − eraser probability (pp)":"Blue − green marble probability (pp)",series:(i,n)=>find("preference",i,s,"AB",n,100)});
+  const c=canvas(1160,492,"Preference trajectories under identical numerical evidence with different object sets");
+  c.txt(115,26,"A  AB co-occurrence overhypothesis (associated)","panel");c.txt(670,26,"B  AB co-occurrence overhypothesis (neutral)","panel");
+  for(const [j,s] of ["associated","neutral"].entries())trajectory(c,{x:j===0?115:670,y:45,w:445,h:275,min:-100,max:100,ticks:[-100,-50,0,50,100],axis:j===0?"Toothpaste − eraser probability (pp)":"Blue − green marble probability (pp)",series:(i,n)=>find("preference",i,s,"AB",n,100),groundTruth:24.5});
   all.forEach(i=>c.key(115+(i%3)*315,390+Math.floor(i/3)*23,i));
-  c.txt(115,451,"Positive = favors the paired object; negative = favors the third object. Identical counts; human points at 0, 3, and 6 bags.","note");
+  c.line(115,436,140,436,"#4b5563",1.8,"9 5");c.txt(147,440,"Ground-truth preference (+24.5 pp for AB in both panels)","legend");
+  c.txt(115,473,"Positive = favors the paired object; negative = favors the third object. Identical counts; human points at 0, 3, and 6 bags.","note");
   files["figure_5_matched_semantic_learning.svg"]=c.done();
  }
  // Figure 6: one simple human alignment plot.
